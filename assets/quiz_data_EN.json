@@ -1,0 +1,1769 @@
+
+{
+  "part1": [
+    {
+      "question": "Yamadanishiki is classified as a 'Late Ripening' (Okute) variety.",
+      "isCorrect": true,
+      "explanation": "Correct. It requires a long growing season and is harvested in October.",
+      "imagePath": null
+    },
+    {
+      "question": "Gohyakumangoku is classified as a 'Late Ripening' variety.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is an 'Early Ripening' (Wase) variety, harvested in August/September.",
+      "imagePath": null
+    },
+    {
+      "question": "Miyamanishiki is primarily grown in northern regions like Nagano and Akita.",
+      "isCorrect": true,
+      "explanation": "Correct. It is highly cold-resistant.",
+      "imagePath": null
+    },
+    {
+      "question": "Omachi is a pure strain variety discovered in Okayama Prefecture.",
+      "isCorrect": true,
+      "explanation": "Correct. It is one of the few non-crossbreed varieties still in use.",
+      "imagePath": null
+    },
+    {
+      "question": "Yamadanishiki was created by crossing Yamadabo and Wataribune.",
+      "isCorrect": true,
+      "explanation": "Correct. This cross took place in Hyogo in 1923.",
+      "imagePath": null
+    },
+    {
+      "question": "Rice plants for Sake are generally shorter than table rice plants.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Sake rice plants are taller (100-150cm), making them prone to lodging.",
+      "imagePath": null
+    },
+    {
+      "question": "Lodging (falling over) negatively affects rice quality by inhibiting translocation of nutrients.",
+      "isCorrect": true,
+      "explanation": "Correct. It stops the flow of starch to the grain and can cause unripe grains.",
+      "imagePath": null
+    },
+    {
+      "question": "A large diurnal temperature range (day/night difference) helps rice grains grow larger.",
+      "isCorrect": true,
+      "explanation": "Correct. Cool nights reduce the plant's respiration, conserving starch.",
+      "imagePath": null
+    },
+    {
+      "question": "Shinpaku is formed due to loose starch packing in the center of the grain.",
+      "isCorrect": true,
+      "explanation": "Correct. The voids reflect light, appearing white (opaque).",
+      "imagePath": null
+    },
+    {
+      "question": "Koshitanrei is a cross between Yamadanishiki and Omachi.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is a cross between Yamadanishiki and Gohyakumangoku (developed in Niigata).",
+      "imagePath": null
+    },
+    {
+      "question": "The ideal weight for 1,000 grains (Senryu-ju) of premium Sake rice is over 25g.",
+      "isCorrect": true,
+      "explanation": "Correct. Standard table rice is usually 20-22g.",
+      "imagePath": null
+    },
+    {
+      "question": "Cracked rice (Doware-mai) during polishing is caused by rapid drying or heating.",
+      "isCorrect": true,
+      "explanation": "Correct. Careful friction heat management is required.",
+      "imagePath": null
+    },
+    {
+      "question": "Flat Polishing (Henpei Seimai) removes proteins more efficiently than Spheroidal Polishing.",
+      "isCorrect": true,
+      "explanation": "Correct. It follows the shape of the grain, preserving the length while polishing the width.",
+      "imagePath": null
+    },
+    {
+      "question": "Nitrogen in the soil is essential for low-protein rice.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Too much Nitrogen fertilizer INCREASES protein content in the rice, which is undesirable.",
+      "imagePath": null
+    },
+    {
+      "question": "Dewasansan is the flagship rice of Yamagata Prefecture.",
+      "isCorrect": true,
+      "explanation": "Correct. Used for 'Junmai Ginjo Dewasansan' certification.",
+      "imagePath": null
+    },
+    {
+      "question": "Akaita-komachi is a famous Sake rice variety.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Akita-sake-komachi is the correct name.",
+      "imagePath": null
+    },
+    {
+      "question": "Hard water promotes strong, rapid fermentation.",
+      "isCorrect": true,
+      "explanation": "Correct. Minerals like K, Mg, and P aid yeast metabolism.",
+      "imagePath": null
+    },
+    {
+      "question": "Miyamizu water is rich in Phosphorus and Potassium.",
+      "isCorrect": true,
+      "explanation": "Correct. It is considered 'Hard Water' in the context of Sake brewing.",
+      "imagePath": null
+    },
+    {
+      "question": "Soft water brewing methods (Nansui-jikomi) were perfected in Hiroshima.",
+      "isCorrect": true,
+      "explanation": "Correct. By Senzaburo Miura, involving low-temp fermentation.",
+      "imagePath": null
+    },
+    {
+      "question": "Iron causes the Sake to darken and develop a rusty smell.",
+      "isCorrect": true,
+      "explanation": "Correct. It reacts with Deferriferrichrysin (produced by Koji) to turn brown.",
+      "imagePath": null
+    },
+    {
+      "question": "Manganese in water turns Sake cloudy when exposed to UV light.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Manganese is undesirable because it can accelerate light-induced deterioration/discoloration (and related off-notes) rather than simply making Sake 'cloudy'.",
+      "imagePath": null
+    },
+    {
+      "question": "Steeping time for Daiginjo rice is measured in minutes.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is often measured in seconds.",
+      "imagePath": null
+    },
+    {
+      "question": "The target water absorption ratio for Daiginjo steaming is around 33%.",
+      "isCorrect": true,
+      "explanation": "Correct. Generally around 30% (often ~28–33%, depending on polishing and style).",
+      "imagePath": null
+    },
+    {
+      "question": "Koshi-hikari is widely used for premium Ginjo Sake.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is a table rice. While used for Futsushu, it is rarely used for premium Ginjo.",
+      "imagePath": null
+    },
+    {
+      "question": "Ginpu is a rice variety grown in Hokkaido.",
+      "isCorrect": true,
+      "explanation": "Correct. Suitable for the cold climate.",
+      "imagePath": null
+    },
+    {
+      "question": "Aibugamo farming avoids the use of herbicides.",
+      "isCorrect": true,
+      "explanation": "Correct. Ducks eat the weeds.",
+      "imagePath": null
+    },
+    {
+      "question": "'Tokuto' (Special Grade) is the highest inspection grade.",
+      "isCorrect": false,
+      "explanation": "Incorrect. 'Tokujo' (Special High Grade) is higher than Tokuto.",
+      "imagePath": null
+    },
+    {
+      "question": "Rice grain sorting screens (Furui) for Sake rice are 1.7mm wide.",
+      "isCorrect": false,
+      "explanation": "Incorrect. They are typically 2.0mm or larger for premium rice (e.g., Yamadanishiki often uses 2.2mm).",
+      "imagePath": null
+    },
+    {
+      "question": "High lipid content in rice leads to aged aroma (Hine-ka) precursors.",
+      "isCorrect": true,
+      "explanation": "Correct. Fatty acids break down into offensive aromas.",
+      "imagePath": null
+    },
+    {
+      "question": "Potassium (K) speeds up fermentation.",
+      "isCorrect": true,
+      "explanation": "Correct. It promotes yeast growth.",
+      "imagePath": null
+    },
+    {
+      "question": "Rice polishing generates heat, which can crack the rice.",
+      "isCorrect": true,
+      "explanation": "Correct. Rice must be cooled during the process.",
+      "imagePath": null
+    },
+    {
+      "question": "Nuka (bran) is separated into 'Aka-nuka' and 'Shiro-nuka'.",
+      "isCorrect": true,
+      "explanation": "Correct. Aka-nuka is the outer layer (fertilizer), Shiro-nuka is the inner (food/cosmetics).",
+      "imagePath": null
+    },
+    {
+      "question": "Shinpaku has low water absorption.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Its porous structure absorbs water very readily.",
+      "imagePath": null
+    },
+    {
+      "question": "Yamadanishiki is susceptible to lodging due to its tall stalk.",
+      "isCorrect": true,
+      "explanation": "Correct. It is difficult to grow.",
+      "imagePath": null
+    },
+    {
+      "question": "Gohyakumangoku usually yields a clean, dry Sake.",
+      "isCorrect": true,
+      "explanation": "Correct. Due to its physical properties, it dissolves cleanly.",
+      "imagePath": null
+    },
+    {
+      "question": "Omachi often produces Sake with a wide, earthy, and herbal flavor profile.",
+      "isCorrect": true,
+      "explanation": "Correct. Often described as having 'depth'.",
+      "imagePath": null
+    },
+    {
+      "question": "Kame-no-o is a modern crossbreed variety.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is an heirloom pure strain (ancestor of many varieties).",
+      "imagePath": null
+    },
+    {
+      "question": "Using 'Limited Water Absorption' aims to prevent the rice from becoming too soft.",
+      "isCorrect": true,
+      "explanation": "Correct. Soft (soggy) rice melts too fast in the mash.",
+      "imagePath": null
+    },
+    {
+      "question": "Using drier (less wet) steam helps avoid soggy rice.",
+      "isCorrect": true,
+      "explanation": "Correct. High quality steaming (producing rice with hard outer, soft inner) requires strict moisture control.",
+      "imagePath": null
+    },
+    {
+      "question": "Cooling rice after steaming is called 'Horei'.",
+      "isCorrect": true,
+      "explanation": "Correct. It brings the rice to the target temperature for Koji or Mash.",
+      "imagePath": null
+    }
+  ],
+  "part2": [
+    {
+      "question": "Aspergillus oryzae is the scientific name for Yellow Koji.",
+      "isCorrect": true,
+      "explanation": "Correct. The standard mold for Sake.",
+      "imagePath": null
+    },
+    {
+      "question": "Alpha-amylase enzyme converts starch into glucose.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Alpha-amylase liquefies starch (dextrins). Glucoamylase creates glucose.",
+      "imagePath": null
+    },
+    {
+      "question": "Glucoamylase is the enzyme responsible for sweetness.",
+      "isCorrect": true,
+      "explanation": "Correct. It breaks dextrins down into single glucose units.",
+      "imagePath": null
+    },
+    {
+      "question": "Protease enzyme breaks down proteins into amino acids.",
+      "isCorrect": true,
+      "explanation": "Correct. Responsible for Umami and Acidity.",
+      "imagePath": null
+    },
+    {
+      "question": "So-haze (Total) Koji is covered completely in mold and is used for Ginjo.",
+      "isCorrect": false,
+      "explanation": "Incorrect. So-haze is powerful and used for Junmai/Futsu. Ginjo uses Tsuki-haze.",
+      "imagePath": null
+    },
+    {
+      "question": "Tsuki-haze (Spotted) Koji has mold penetrating deep into the core.",
+      "isCorrect": true,
+      "explanation": "Correct. It provides a controlled, steady supply of sugar.",
+      "imagePath": null
+    },
+    {
+      "question": "Koji making takes approximately 48 hours.",
+      "isCorrect": true,
+      "explanation": "Correct. Standard timing. Ginjo Koji may take longer (50+ hours).",
+      "imagePath": null
+    },
+    {
+      "question": "Tokoko is the first stage of Koji making where spores are sprinkled.",
+      "isCorrect": false,
+      "explanation": "Incorrect. The spore-sprinkling/initial mixing stage is commonly called 'Tanekiri' and/or 'Tokomomi', not 'Tokoko'.",
+      "imagePath": null
+    },
+    {
+      "question": "Mori is the stage where Koji is broken up and arranged in boxes/mounds.",
+      "isCorrect": true,
+      "explanation": "Correct. Usually done about 24 hours in.",
+      "imagePath": null
+    },
+    {
+      "question": "De-koji is the final stage when Koji is taken out of the room.",
+      "isCorrect": true,
+      "explanation": "Correct. It is then cooled (Deguchi) to stop growth.",
+      "imagePath": null
+    },
+    {
+      "question": "Shubo (Starter) aims to produce a pure culture of Koji.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Shubo aims to produce YEAST.",
+      "imagePath": null
+    },
+    {
+      "question": "Sokujo-moto takes about 14 days to complete.",
+      "isCorrect": true,
+      "explanation": "Correct.",
+      "imagePath": null
+    },
+    {
+      "question": "Kimoto uses 'Yama-oroshi' (mashing) to expose starch to natural enzymes.",
+      "isCorrect": true,
+      "explanation": "Correct. This speeds up the liquefaction in cold conditions.",
+      "imagePath": null
+    },
+    {
+      "question": "Yamahai relies on 'Enzyme dissolution' instead of physical mashing.",
+      "isCorrect": true,
+      "explanation": "Correct. Introduced in 1909.",
+      "imagePath": null
+    },
+    {
+      "question": "In Kimoto, Nitrate-reducing bacteria convert Nitrates into Nitrites.",
+      "isCorrect": true,
+      "explanation": "Correct. This 'Nitrite Phase' kills wild yeast and unwanted bacteria.",
+      "imagePath": null
+    },
+    {
+      "question": "Lactic acid bacteria appear after the Nitrite Phase in Kimoto.",
+      "isCorrect": true,
+      "explanation": "Correct. They generate lactic acid, which eventually neutralizes the nitrite.",
+      "imagePath": null
+    },
+    {
+      "question": "Yeast is added to Kimoto at the very beginning.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Yeast is added (or naturally appears) only AFTER the acid has sterilized the mash.",
+      "imagePath": null
+    },
+    {
+      "question": "Kyokai No. 7 was discovered at Masumi Brewery (Nagano).",
+      "isCorrect": true,
+      "explanation": "Correct. It has a classic, reliable profile (less aggressively aromatic than some modern ginjo-specialized yeasts).",
+      "imagePath": null
+    },
+    {
+      "question": "Kyokai No. 9 was discovered at Kumamoto Sake Research Center.",
+      "isCorrect": true,
+      "explanation": "Correct. Known as 'Kumamoto Yeast', crucial for Ginjo.",
+      "imagePath": null
+    },
+    {
+      "question": "Kyokai No. 6 is the oldest yeast still in use, from Aramasa.",
+      "isCorrect": true,
+      "explanation": "Correct. It is a cold-tolerant yeast.",
+      "imagePath": null
+    },
+    {
+      "question": "No. 1801 is a yeast known for producing high Isoamyl Acetate.",
+      "isCorrect": false,
+      "explanation": "Incorrect. No. 1801 is famous for high Ethyl Caproate (Apple) aroma, not primarily Isoamyl Acetate.",
+      "imagePath": null
+    },
+    {
+      "question": "Ethyl Caproate gives an aroma of Banana.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Ethyl Caproate = Apple/Pear. Isoamyl Acetate = Banana/Melon.",
+      "imagePath": null
+    },
+    {
+      "question": "Isoamyl Acetate gives an aroma of Banana.",
+      "isCorrect": true,
+      "explanation": "Correct.",
+      "imagePath": null
+    },
+    {
+      "question": "Cerulenin-resistant yeast strains produce higher Ginjo aroma.",
+      "isCorrect": true,
+      "explanation": "Correct. They produce less fatty acid, boosting ester production.",
+      "imagePath": null
+    },
+    {
+      "question": "High yeast density in Shubo is around 100 million cells per gram.",
+      "isCorrect": true,
+      "explanation": "Correct (10^8). Needed to dominate the main mash.",
+      "imagePath": null
+    },
+    {
+      "question": "The main mash (Moromi) pH is typically around 3.0.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is usually around 4.0 - 4.5.",
+      "imagePath": null
+    },
+    {
+      "question": "Sokujo-moto adds Lactic Acid to lower pH and sterilize.",
+      "isCorrect": true,
+      "explanation": "Correct. It skips the natural bacterial phase.",
+      "imagePath": null
+    },
+    {
+      "question": "Ko-on Toka Moto (High Temp Saccharification) is the fastest starter method.",
+      "isCorrect": true,
+      "explanation": "Correct. It uses 55-60°C heat to sterilize and saccharify quickly.",
+      "imagePath": null
+    },
+    {
+      "question": "Sotmai refers to the rice used for making Koji.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is 'Koji-mai'. 'Sotmai' isn't a standard term.",
+      "imagePath": null
+    },
+    {
+      "question": "Kakemai is the rice added directly to the mash (not made into Koji).",
+      "isCorrect": true,
+      "explanation": "Correct. It provides the bulk of the starch.",
+      "imagePath": null
+    },
+    {
+      "question": "Aruten (Alcohol Addition) is usually done when the Baume is negative.",
+      "isCorrect": true,
+      "explanation": "Correct. At the very end of fermentation.",
+      "imagePath": null
+    },
+    {
+      "question": "Low-temperature fermentation is used to slow fermentation and preserve delicate aroma/ester profile.",
+      "isCorrect": true,
+      "explanation": "Correct. High temperatures would blow off volatile aromas.",
+      "imagePath": null
+    },
+    {
+      "question": "Tome-zoe is the largest addition of rice/water in Sandan-jikomi.",
+      "isCorrect": true,
+      "explanation": "Correct. It is usually double the size of Naka-zoe.",
+      "imagePath": null
+    },
+    {
+      "question": "4MMP is a compound responsible for Muscat/Grapefruit aroma.",
+      "isCorrect": true,
+      "explanation": "Correct. Found in some modern yeasts and low-glutelin rice.",
+      "imagePath": null
+    },
+    {
+      "question": "Diacetyl gives Sake a yogurt/dairy smell.",
+      "isCorrect": true,
+      "explanation": "Correct. Often considered a fault (Tsuwari-ka) if too strong.",
+      "imagePath": null
+    },
+    {
+      "question": "Yeast dies naturally when alcohol reaches 10%.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Sake yeast is tough and survives up to 20% alcohol.",
+      "imagePath": null
+    },
+    {
+      "question": "The final stage of Koji making involves cooling and drying to stop mold growth.",
+      "isCorrect": true,
+      "explanation": "Correct. This stage (De-koji/Deguchi) is crucial to lock in the enzyme balance.",
+      "imagePath": null
+    },
+    {
+      "question": "Albumin and Globulin are proteins found in rice.",
+      "isCorrect": true,
+      "explanation": "Correct. They are broken down into amino acids.",
+      "imagePath": null
+    },
+    {
+      "question": "White Koji (Aspergillus kawachii) produces large amounts of Citric Acid.",
+      "isCorrect": true,
+      "explanation": "Correct. Used for Shochu and some modern acidic Sake.",
+      "imagePath": null
+    },
+    {
+      "question": "Baume (Bo-me) is a measure of Alcohol.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It measures Specific Gravity (density), indicating sugar levels.",
+      "imagePath": null
+    },
+    {
+      "question": "As fermentation progresses, the Baume value drops.",
+      "isCorrect": true,
+      "explanation": "Correct. Sugar turns into alcohol (which is lighter than water).",
+      "imagePath": null
+    },
+    {
+      "question": "Black Koji produces Citric Acid.",
+      "isCorrect": true,
+      "explanation": "Correct. It is the ancestor of White Koji.",
+      "imagePath": null
+    },
+    {
+      "question": "Cel-24 is a yeast strain from Kochi Prefecture.",
+      "isCorrect": true,
+      "explanation": "Correct. Known for extremely high fruity aroma (apple/pineapple).",
+      "imagePath": null
+    },
+    {
+      "question": "M310 is a yeast strain from Ibaraki.",
+      "isCorrect": true,
+      "explanation": "Correct. A mutation of No. 10 yeast.",
+      "imagePath": null
+    },
+    {
+      "question": "Flower Yeast (Hana Kobo) was isolated by Tokyo University of Agriculture.",
+      "isCorrect": true,
+      "explanation": "Correct. Isolated from various flowers (Abelia, Begonia, etc.).",
+      "imagePath": null
+    },
+    {
+      "question": "Adding water during fermentation is called 'Oi-mizu'.",
+      "isCorrect": true,
+      "explanation": "Correct. Used to control fermentation speed and alcohol concentration.",
+      "imagePath": null
+    },
+    {
+      "question": "Jozo-alcohol must be 95% pure alcohol.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Jozo-alcohol is a highly rectified neutral spirit; it's often very high proof, but 'must be exactly 95%' is too strict.",
+      "imagePath": null
+    },
+    {
+      "question": "Sake typically contains 5 times more succinic acid than wine.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Succinic acid is a key organic acid in Sake and contributes umami, but '5x more than wine' is not a reliable general rule.",
+      "imagePath": null
+    },
+    {
+      "question": "Yeast respiration requires Oxygen.",
+      "isCorrect": true,
+      "explanation": "Correct. Oxygen is needed for reproduction in the early stages.",
+      "imagePath": null
+    },
+    {
+      "question": "Anaerobic conditions promote Alcohol Fermentation.",
+      "isCorrect": true,
+      "explanation": "Correct. Without oxygen, yeast switches to fermentation.",
+      "imagePath": null
+    }
+  ],
+
+  "part3": [
+    {
+      "question": "The 'Fune' press applies pressure from the sides using an air bladder.",
+      "isCorrect": false,
+      "explanation": "Incorrect. That describes a 'Yabuta' (membrane) press. 'Fune' is a vertical box press where bags are stacked and pressed from above.",
+      "imagePath": null
+    },
+    {
+      "question": "Fukuro-zuri (Drip Pressing) relies solely on gravity to separate the Sake.",
+      "isCorrect": true,
+      "explanation": "Correct. It produces the most delicate Sake, often used for competition entries (Tobin-gakoi).",
+      "imagePath": null
+    },
+    {
+      "question": "Activated Carbon (Charcoal) is used primarily to add aroma to Sake.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is used to REMOVE color and unwanted aromas/flavors (fining).",
+      "imagePath": null
+    },
+    {
+      "question": "Excessive carbon fining can strip a Sake of its character and body.",
+      "isCorrect": true,
+      "explanation": "Correct. This can result in a thin, watery Sake.",
+      "imagePath": null
+    },
+    {
+      "question": "The main compound responsible for 'Light Strike' (Nikko-shu) is 3-methyl-2-butene-1-thiol (MBT).",
+      "isCorrect": true,
+      "explanation": "Correct. It has a skunky, onion-like smell.",
+      "imagePath": null
+    },
+    {
+      "question": "Light Strike can occur within minutes of exposure to direct sunlight.",
+      "isCorrect": true,
+      "explanation": "Correct. UV rays trigger the reaction very quickly.",
+      "imagePath": null
+    },
+    {
+      "question": "2,4,6-Trichloroanisole (TCA) causes a musty, moldy odor.",
+      "isCorrect": true,
+      "explanation": "Correct. This is known as 'Cork Taint' (or wood taint in Sake).",
+      "imagePath": null
+    },
+    {
+      "question": "Diacetyl produces a buttery or yogurt-like aroma.",
+      "isCorrect": true,
+      "explanation": "Correct. In excess, it is considered a fault (Tsuwari-ka), often linked to contamination.",
+      "imagePath": null
+    },
+    {
+      "question": "Acetaldehyde gives Sake a distinct aroma of green apple or fresh cut grass.",
+      "isCorrect": true,
+      "explanation": "Correct. It is common in Shinshu (New Sake) but can be harsh in excess.",
+      "imagePath": null
+    },
+    {
+      "question": "Sotolon is the compound responsible for the aroma of maple syrup or curry in aged Sake.",
+      "isCorrect": true,
+      "explanation": "Correct. It develops during oxidative maturation.",
+      "imagePath": null
+    },
+    {
+      "question": "Dimethyl Sulfide (DMS) increases during bottle aging and smells like corn or seaweed.",
+      "isCorrect": true,
+      "explanation": "Correct. It is a key characteristic of bottle-aged Sake.",
+      "imagePath": null
+    },
+    {
+      "question": "The Maillard Reaction is responsible for the browning of aged Sake.",
+      "isCorrect": true,
+      "explanation": "Correct. It is the reaction between amino acids and sugars.",
+      "imagePath": null
+    },
+    {
+      "question": "Pasteurization is typically done at 60-65°C to deactivate enzymes and kill bacteria.",
+      "isCorrect": true,
+      "explanation": "Correct. If enzymes remain active, they can turn the Sake sweet and unpleasantly grainy.",
+      "imagePath": null
+    },
+    {
+      "question": "True 'Hiochi' bacteria are tolerant to alcohol.",
+      "isCorrect": true,
+      "explanation": "Correct. They can survive in 15-20% alcohol, which makes them dangerous for Sake.",
+      "imagePath": null
+    },
+    {
+      "question": "Hiochi bacteria require Mevalonic Acid to grow.",
+      "isCorrect": true,
+      "explanation": "Correct. Koji produces Mevalonic Acid, making Sake a perfect host.",
+      "imagePath": null
+    },
+    {
+      "question": "Arabashiri (First Run) often has a lower alcohol content than other fractions.",
+      "isCorrect": true,
+      "explanation": "Correct. It tends to be lower in alcohol and slightly wild.",
+      "imagePath": null
+    },
+    {
+      "question": "Seme (Last Run) is typically the cleanest and most aromatic fraction.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Seme often contains off-flavors and astringency from high pressure.",
+      "imagePath": null
+    },
+    {
+      "question": "Membrane filtration can remove bacteria.",
+      "isCorrect": true,
+      "explanation": "Correct. 0.45 micron filters are often used for sterile filtration.",
+      "imagePath": null
+    },
+    {
+      "question": "Kieselguhr (Diatomaceous Earth) is used for coarse filtration.",
+      "isCorrect": true,
+      "explanation": "Correct. It removes yeast and larger particles.",
+      "imagePath": null
+    },
+    {
+      "question": "Aging Sake in cedar barrels (Taru) increases the perception of acidity.",
+      "isCorrect": false,
+      "explanation": "Incorrect. The wood aromatics often mask sharpness, making it seem smoother/sweeter.",
+      "imagePath": null
+    },
+    {
+      "question": "Oxidative aging requires the presence of oxygen.",
+      "isCorrect": true,
+      "explanation": "Correct. This happens in tanks or permeable vessels, leading to darker color and Sotolon.",
+      "imagePath": null
+    },
+    {
+      "question": "Reductive aging occurs when oxygen is excluded (e.g., in bottle).",
+      "isCorrect": true,
+      "explanation": "Correct. This preserves color and develops aromas like DMS.",
+      "imagePath": null
+    },
+    {
+      "question": "Flash Pasteurization heats the Sake in the bottle.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It heats the Sake in a pipe/plate heat exchanger before bottling.",
+      "imagePath": null
+    },
+    {
+      "question": "Nama-hine is a fault smell caused by enzymes in unpasteurized Sake.",
+      "isCorrect": true,
+      "explanation": "Correct. It smells like malt, burnt rubber, or nuts (Isovaleraldehyde).",
+      "imagePath": null
+    },
+    {
+      "question": "Ferrous iron (Fe2+) is readily oxidized to Ferric iron (Fe3+) in the presence of oxygen.",
+      "isCorrect": true,
+      "explanation": "Correct. Ferric iron causes undesirable browning in Sake.",
+      "imagePath": null
+    },
+    {
+      "question": "Genshu (Undiluted Sake) must have an alcohol content of at least 20%.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Genshu simply means no water was added; low-alcohol Genshu exists.",
+      "imagePath": null
+    },
+    {
+      "question": "Ori-sage involves adding a fining agent to settle the lees.",
+      "isCorrect": true,
+      "explanation": "Correct. Persimmon tannin or protein fining agents are sometimes used.",
+      "imagePath": null
+    },
+    {
+      "question": "Sake aged at 15°C ages faster than Sake aged at 5°C.",
+      "isCorrect": true,
+      "explanation": "Correct. Chemical reactions double in speed for roughly every 10°C rise.",
+      "imagePath": null
+    },
+    {
+      "question": "Isovaleraldehyde is the main component of 'Mure-ka' (musty/stuffy smell).",
+      "isCorrect": true,
+      "explanation": "Correct. Associated with Nama-hine.",
+      "imagePath": null
+    },
+    {
+      "question": "Ethyl Carbamate is a carcinogen that can form in Sake during storage.",
+      "isCorrect": true,
+      "explanation": "Correct. Breweries aim to minimize urea (its precursor) to prevent this.",
+      "imagePath": null
+    },
+    {
+      "question": "A Yabuta press is a continuous press.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is a batch press (accordion style).",
+      "imagePath": null
+    },
+    {
+      "question": "Sake color is measured using the 'Nihonshu-do' scale.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Color is measured by 'Color Number' (e.g., A.O.D. at 430nm) or visually.",
+      "imagePath": null
+    },
+    {
+      "question": "Carbon filtration can correct a Sake that is slightly too acidic.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Carbon cannot remove acids. It removes color and aroma compounds.",
+      "imagePath": null
+    },
+    {
+      "question": "Ferric iron reacts with polyphenols to create a black/hazy precipitate.",
+      "isCorrect": true,
+      "explanation": "Correct. This is why iron is strictly avoided.",
+      "imagePath": null
+    },
+    {
+      "question": "Specific Gravity decreases as alcohol increases.",
+      "isCorrect": true,
+      "explanation": "Correct. Alcohol is lighter than water.",
+      "imagePath": null
+    },
+    {
+      "question": "In pasteurization, 'Cooling spots' in the bottle can lead to spoilage.",
+      "isCorrect": true,
+      "explanation": "Correct. If the center of the bottle doesn't reach 60°C+.",
+      "imagePath": null
+    },
+    {
+      "question": "Maturation makes the texture of Sake rougher.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Maturation generally integrates flavors and makes the texture smoother/rounder.",
+      "imagePath": null
+    },
+    {
+      "question": "Bitter compounds in Sake include Tyrosol and Tryptophol.",
+      "isCorrect": true,
+      "explanation": "Correct. These are higher alcohols derived from amino acids.",
+      "imagePath": null
+    },
+    {
+      "question": "4-Vinylguaiacol (4VG) smells like clove and is desirable in Ginjo.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It smells like clove/smoke and is generally considered a fault in Ginjo (though acceptable in some aged/classic styles).",
+      "imagePath": null
+    },
+    {
+      "question": "Sake can react with aluminum containers.",
+      "isCorrect": true,
+      "explanation": "Correct. Aluminum cans for Sake are specially coated to prevent corrosion.",
+      "imagePath": null
+    },
+    {
+      "question": "Paper cartons (Tetra Pak) protect Sake from light better than green glass.",
+      "isCorrect": true,
+      "explanation": "Correct. They are opaque.",
+      "imagePath": null
+    },
+    {
+      "question": "Kasseitan is the Japanese word for Activated Carbon.",
+      "isCorrect": true,
+      "explanation": "Correct.",
+      "imagePath": null
+    },
+    {
+      "question": "Sulfur-like smells can be produced by yeast under stress.",
+      "isCorrect": true,
+      "explanation": "Correct. Lack of nitrogen can cause Hydrogen Sulfide (rotten egg) production.",
+      "imagePath": null
+    },
+    {
+      "question": "Acidity usually increases slightly during maturation.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Acidity stays relatively constant, but the *perception* of it softens.",
+      "imagePath": null
+    },
+    {
+      "question": "Pasteurization prevents the Maillard Reaction.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Heat actually accelerates it initially, though pasteurization prevents enzymatic browning.",
+      "imagePath": null
+    },
+    {
+      "question": "Nama-zake should be stored below 5°C.",
+      "isCorrect": true,
+      "explanation": "Correct. To prevent Nama-hine and bacterial growth.",
+      "imagePath": null
+    },
+    {
+      "question": "Cloudy Sake (Nigori) risks re-fermentation in the bottle.",
+      "isCorrect": true,
+      "explanation": "Correct. If enzymes/yeast are active and sugar is present (gas explosion risk).",
+      "imagePath": null
+    }
+  ],
+  "part4": [
+    {
+      "question": "GI Yamagata was the first GI for Sake covering an entire prefecture.",
+      "isCorrect": true,
+      "explanation": "Correct. Designated in 2016.",
+      "imagePath": null
+    },
+    {
+      "question": "GI Nada requires the use of 'Miyamizu' water.",
+      "isCorrect": true,
+      "explanation": "Correct. This hard water source is essential for the GI definition.",
+      "imagePath": null
+    },
+    {
+      "question": "GI Hakusan requires the Sake to be produced and bottled within the specific region defined by the GI.",
+      "isCorrect": true,
+      "explanation": "Correct. The entire process must be local according to the GI specifications.",
+      "imagePath": null
+    },
+    {
+      "question": "The 'Tax Law' definition of Seishu requires alcohol to be less than 22%.",
+      "isCorrect": true,
+      "explanation": "Correct. Above 22%, it is taxed as Liqueur/Spirits.",
+      "imagePath": null
+    },
+    {
+      "question": "Under the Liquor Tax Law, Sake must be made using Rice, Koji, and Water.",
+      "isCorrect": true,
+      "explanation": "Correct. These are the mandatory raw materials.",
+      "imagePath": null
+    },
+    {
+      "question": "In Food Pairing, 'Umami Synergy' occurs between Glutamate and Inosinate.",
+      "isCorrect": true,
+      "explanation": "Correct. Sake (Glutamate) + Seafood (Inosinate) = Multiplied Umami.",
+      "imagePath": null
+    },
+    {
+      "question": "Sake is high in Succinic Acid compared to wine.",
+      "isCorrect": true,
+      "explanation": "Correct. Succinic acid gives Sake its warm, savory shellfish-like depth.",
+      "imagePath": null
+    },
+    {
+      "question": "The 'Wash Effect' refreshes the palate by washing away fat and oils.",
+      "isCorrect": true,
+      "explanation": "Correct. This prepares the mouth for the next bite.",
+      "imagePath": null
+    },
+    {
+      "question": "Spicy food pairs well with dry, high-alcohol Sake.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Alcohol amplifies heat/spice. Sweet or Sparkling Sake is a better match.",
+      "imagePath": null
+    },
+    {
+      "question": "Sake generally has lower total acidity than white wine.",
+      "isCorrect": true,
+      "explanation": "Correct. Sake is low acid, making it feel softer.",
+      "imagePath": null
+    },
+    {
+      "question": "Lactic acid in Sake pairs well with dairy products.",
+      "isCorrect": true,
+      "explanation": "Correct. Like pairs with like (e.g., Kimoto with cheese sauce).",
+      "imagePath": null
+    },
+    {
+      "question": "A tulip-shaped glass with a narrower rim helps concentrate the aroma of Sake.",
+      "isCorrect": true,
+      "explanation": "Correct. The shape captures and focuses the aromatic compounds.",
+      "imagePath": null
+    },
+    {
+      "question": "ISO Tasting Glasses are standard for WSET Sake exams.",
+      "isCorrect": true,
+      "explanation": "Correct. They provide a consistent standard for evaluation.",
+      "imagePath": null
+    },
+    {
+      "question": "'Tobikiri-kan' refers to Sake heated to 55°C or higher.",
+      "isCorrect": true,
+      "explanation": "Correct. Very hot sake.",
+      "imagePath": null
+    },
+    {
+      "question": "Heating Sake masks off-flavors.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Heat often amplifies off-flavors and alcohol burn.",
+      "imagePath": null
+    },
+    {
+      "question": "Blue cheese is considered a difficult pairing for Sake.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is a classic match for Koshu (Aged Sake) or sweet Kijoshu.",
+      "imagePath": null
+    },
+    {
+      "question": "Shellfish is a bad match for Sake due to iron.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Sake has low iron, making it the PERFECT match for shellfish.",
+      "imagePath": null
+    },
+    {
+      "question": "The 'National New Sake Appraising' (Zenkoku Shinshu Kanpyokai) is held in spring.",
+      "isCorrect": true,
+      "explanation": "Correct. It judges the new Sake of the year.",
+      "imagePath": null
+    },
+    {
+      "question": "Toji Guilds (e.g., Nanbu, Echigo) are unions of brewery workers.",
+      "isCorrect": true,
+      "explanation": "Correct. They pass down specific techniques (Ryuha).",
+      "imagePath": null
+    },
+    {
+      "question": "Nanbu Toji is from Iwate Prefecture.",
+      "isCorrect": true,
+      "explanation": "Correct. One of the largest guilds.",
+      "imagePath": null
+    },
+    {
+      "question": "Echigo Toji is from Niigata Prefecture.",
+      "isCorrect": true,
+      "explanation": "Correct. Known for 'Tanrei Karakuchi' style.",
+      "imagePath": null
+    },
+    {
+      "question": "Tamba Toji is from Kyoto/Hyogo border area.",
+      "isCorrect": true,
+      "explanation": "Correct. Historically served the Nada breweries.",
+      "imagePath": null
+    },
+    {
+      "question": "The 'Sake Day' in Japan is November 1st.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is October 1st (traditional start of brewing season).",
+      "imagePath": null
+    },
+    {
+      "question": "Sugidama (Cedar Ball) is hung to announce the start of pressing new Sake.",
+      "isCorrect": true,
+      "explanation": "Correct. It turns from green to brown, indicating maturation.",
+      "imagePath": null
+    },
+    {
+      "question": "WSET Level 3 Systematic Approach to Tasting (SAT) includes 'Mousse' for sparkling sake.",
+      "isCorrect": true,
+      "explanation": "Correct. Evaluating the quality of the bubbles.",
+      "imagePath": null
+    },
+    {
+      "question": "In WSET Level 3 SAT, aroma intensity is rated on a 5-point scale.",
+      "isCorrect": true,
+      "explanation": "Correct. Light - Medium(-) - Medium - Medium(+) - Pronounced.",
+      "imagePath": null
+    },
+    {
+      "question": "Sake can legally be made with other grains like corn or barley.",
+      "isCorrect": false,
+      "explanation": "Incorrect. If other grains are used, it is not 'Seishu'. It becomes 'Other Brewed Liquor'.",
+      "imagePath": null
+    },
+    {
+      "question": "Mirin is a type of Sake.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Mirin is a distinct category (sweet cooking rice wine).",
+      "imagePath": null
+    },
+    {
+      "question": "Amazake contains 15% alcohol.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Amazake is usually non-alcoholic (<1%) or very low alcohol.",
+      "imagePath": null
+    },
+    {
+      "question": "Shochu is a type of brewed beverage like Sake.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Shochu is DISTILLED.",
+      "imagePath": null
+    },
+    {
+      "question": "Koji spores are dangerous to inhale.",
+      "isCorrect": true,
+      "explanation": "Correct. In large quantities (Farmer's lung), though safe in Sake.",
+      "imagePath": null
+    },
+    {
+      "question": "Using a decanter for Sake can help open up 'reduced' aromas.",
+      "isCorrect": true,
+      "explanation": "Correct. Reduction smells (sulfur) can blow off with aeration.",
+      "imagePath": null
+    },
+    {
+      "question": "A 'Snifter' glass is suitable for Aged Sake (Koshu).",
+      "isCorrect": true,
+      "explanation": "Correct. The shape captures the complex bouquet (brandy-like).",
+      "imagePath": null
+    },
+    {
+      "question": "Sake warms up faster in a small cup than a large glass.",
+      "isCorrect": true,
+      "explanation": "Correct. Thermal mass.",
+      "imagePath": null
+    },
+    {
+      "question": "Sake labeling rules are defined by the NTA (National Tax Agency).",
+      "isCorrect": true,
+      "explanation": "Correct.",
+      "imagePath": null
+    },
+    {
+      "question": "There are over 100 GI designations for Sake in Japan.",
+      "isCorrect": false,
+      "explanation": "Incorrect. There are roughly 15-20 specific Sake GIs (as of 2024), though growing.",
+      "imagePath": null
+    },
+    {
+      "question": "GI Harima is known for Yamadanishiki.",
+      "isCorrect": true,
+      "explanation": "Correct. Harima (Hyogo) is the home of Yamadanishiki.",
+      "imagePath": null
+    },
+    {
+      "question": "Sake production has been increasing steadily since 1973.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It peaked in 1973 and has been declining in volume (though value is rising).",
+      "imagePath": null
+    },
+    {
+      "question": "Export of Sake has been decreasing recently.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Exports have been growing significantly.",
+      "imagePath": null
+    },
+    {
+      "question": "The USA is one of the largest export markets for Sake.",
+      "isCorrect": true,
+      "explanation": "Correct.",
+      "imagePath": null
+    },
+    {
+      "question": "China is a major export market for high-end Sake.",
+      "isCorrect": true,
+      "explanation": "Correct.",
+      "imagePath": null
+    },
+    {
+      "question": "Serving Sake 'Mizore' means serving it over ice.",
+      "isCorrect": false,
+      "explanation": "Incorrect. 'Mizore' is slushy (frozen sake). 'On the rocks' is over ice.",
+      "imagePath": null
+    },
+    {
+      "question": "Sake Samurai is a title given by the Japanese government.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is given by the Japan Sake Brewers Association Junior Council.",
+      "imagePath": null
+    },
+    {
+      "question": "Sake fermentation is exothermic (releases heat).",
+      "isCorrect": true,
+      "explanation": "Correct. Cooling is essential.",
+      "imagePath": null
+    },
+    {
+      "question": "Malic acid tastes sharp and refreshing.",
+      "isCorrect": true,
+      "explanation": "Correct. Found in apples.",
+      "imagePath": null
+    },
+    {
+      "question": "Lactic acid tastes warm and savory.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Lactic acid tastes mild, creamy, or sour (like yogurt). Succinic is savory.",
+      "imagePath": null
+    },
+    {
+      "question": "The 'Kanpyokai' (Competition) gold medal is determined solely by chemical analysis.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Sensory evaluation (tasting) is the final decider.",
+      "imagePath": null
+    },
+    {
+      "question": "Sake bottles are typically brown or green to block UV light.",
+      "isCorrect": true,
+      "explanation": "Correct. Clear bottles are risky without UV protection.",
+      "imagePath": null
+    },
+    {
+      "question": "A 'Go' is 180ml.",
+      "isCorrect": true,
+      "explanation": "Correct.",
+      "imagePath": null
+    },
+    {
+      "question": "A 'Sho' is 1.8 Liters.",
+      "isCorrect": true,
+      "explanation": "Correct. 10 Go = 1 Sho.",
+      "imagePath": null
+    },
+    {
+      "question": "A 'To' is 18 Liters.",
+      "isCorrect": true,
+      "explanation": "Correct. 10 Sho = 1 To.",
+      "imagePath": null
+    },
+    {
+      "question": "A 'Koku' is 180 Liters.",
+      "isCorrect": true,
+      "explanation": "Correct. The traditional unit for brewery production volume.",
+      "imagePath": null
+    },
+    {
+      "question": "Sake Kasu can be distilled to make Kasutori Shochu.",
+      "isCorrect": true,
+      "explanation": "Correct. A traditional way to use waste.",
+      "imagePath": null
+    },
+    {
+      "question": "Mirin is often drunk as a beverage in the Edo period.",
+      "isCorrect": true,
+      "explanation": "Correct. It was a sweet luxury drink before becoming a seasoning.",
+      "imagePath": null
+    },
+    {
+      "question": "Toso is a medicinal spiced Sake drunk at New Year.",
+      "isCorrect": true,
+      "explanation": "Correct.",
+      "imagePath": null
+    }
+  ],
+
+  "part5": [
+    {
+      "question": "A positive Sake Meter Value (SMV) indicates the liquid is lighter than water.",
+      "isCorrect": true,
+      "explanation": "Correct. Alcohol is lighter than water. As sugar (heavy) converts to alcohol (light), SMV becomes positive (drier).",
+      "imagePath": null
+    },
+    {
+      "question": "If the SMV is -10, the specific gravity is higher than water.",
+      "isCorrect": true,
+      "explanation": "Correct. High residual sugar makes the liquid heavier/denser.",
+      "imagePath": null
+    },
+    {
+      "question": "San-do (Acidity) measures the total amount of acid in Sake.",
+      "isCorrect": true,
+      "explanation": "Correct. Measured by titration with Sodium Hydroxide.",
+      "imagePath": null
+    },
+    {
+      "question": "Amino Acid Value (Aminosan-do) is measured using Formol titration.",
+      "isCorrect": true,
+      "explanation": "Correct. It measures the volume of amino acids, correlating with Umami and richness.",
+      "imagePath": null
+    },
+    {
+      "question": "A high Glucose content generally makes the Sake taste drier.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Glucose is sugar; higher glucose means sweeter taste.",
+      "imagePath": null
+    },
+    {
+      "question": "Urea is a precursor to Ethyl Carbamate.",
+      "isCorrect": true,
+      "explanation": "Correct. Urea reacts with ethanol to form the carcinogen Ethyl Carbamate. Breweries work to reduce Urea.",
+      "imagePath": null
+    },
+    {
+      "question": "Arginase-deficient yeast produces more Urea.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Arginase-deficient yeast CANNOT produce Urea, so it is safer.",
+      "imagePath": null
+    },
+    {
+      "question": "Deferriferrichrysin is a compound produced by Yeast.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is produced by Koji mold. It reacts with iron to turn Sake red/brown.",
+      "imagePath": null
+    },
+    {
+      "question": "Tyrosol is a bitter compound derived from the amino acid Tyrosine.",
+      "isCorrect": true,
+      "explanation": "Correct. It contributes to the bitterness and complexity of Sake.",
+      "imagePath": null
+    },
+    {
+      "question": "Sotolon smells like burnt rubber.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Sotolon smells like maple syrup, curry, or caramelized sugar (aged aroma).",
+      "imagePath": null
+    },
+    {
+      "question": "Ethyl Caproate (Apple) is highly volatile and evaporates easily.",
+      "isCorrect": true,
+      "explanation": "Correct. This is why Ginjo glasses have narrowed rims to trap it.",
+      "imagePath": null
+    },
+    {
+      "question": "Isoamyl Acetate (Banana) is formed from the amino acid Leucine.",
+      "isCorrect": true,
+      "explanation": "Correct. Low nitrogen conditions encourage its production.",
+      "imagePath": null
+    },
+    {
+      "question": "4-Vinylguaiacol (4VG) is produced by yeast interacting with Ferulic Acid.",
+      "isCorrect": true,
+      "explanation": "Correct. It has a clove-like or smoky aroma.",
+      "imagePath": null
+    },
+    {
+      "question": "Hard water is defined as water containing little Calcium and Magnesium.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Hard water is RICH in Calcium and Magnesium.",
+      "imagePath": null
+    },
+    {
+      "question": "1 degree of German Hardness (dH) is approximately equal to 17.8 ppm (mg/L).",
+      "isCorrect": true,
+      "explanation": "Correct. This conversion factor (x 17.8) is used to convert German degrees to US ppm (as CaCO3).",
+      "imagePath": null
+    },
+    {
+      "question": "Potassium is essential for yeast growth but detrimental if too high for Ginjo.",
+      "isCorrect": true,
+      "explanation": "Correct. Too much potassium speeds up fermentation too much, reducing Ginjo aroma production.",
+      "imagePath": null
+    },
+    {
+      "question": "Alpha-glucosidase is an enzyme that produces glucose.",
+      "isCorrect": true,
+      "explanation": "Correct. Along with Glucoamylase.",
+      "imagePath": null
+    },
+    {
+      "question": "Acid Carboxypeptidase is an enzyme that breaks down peptides into amino acids.",
+      "isCorrect": true,
+      "explanation": "Correct. It is a key protease in Koji.",
+      "imagePath": null
+    },
+    {
+      "question": "Aiyama is a rice variety derived from Yamadanishiki and Omachi.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Aiyama is a cross between Aifune 117 and Yamao 67 (though it shares lineage with Yamadanishiki/Omachi further back).",
+      "imagePath": null
+    },
+    {
+      "question": "Watari-bune is the father strain of Yamadanishiki.",
+      "isCorrect": true,
+      "explanation": "Correct. Yamadabo (Mother) x Wataribune (Father) = Yamadanishiki.",
+      "imagePath": null
+    },
+    {
+      "question": "Kame-no-o was discovered in Yamagata Prefecture.",
+      "isCorrect": true,
+      "explanation": "Correct. Discovered by Abe Kamejiro in 1893. It is an ancient strain revived by modern breweries.",
+      "imagePath": null
+    },
+    {
+      "question": "Yeast strain No. 14 is also known as 'Kanazawa Yeast'.",
+      "isCorrect": true,
+      "explanation": "Correct. Known for low acidity and apple/pear notes.",
+      "imagePath": null
+    },
+    {
+      "question": "Yeast strain No. 10 is also known as 'Meiri Yeast'.",
+      "isCorrect": true,
+      "explanation": "Correct. Discovered in Ibaraki (Meiri Shurui). Low acid, high Ginjo aroma.",
+      "imagePath": null
+    },
+    {
+      "question": "Foamless yeast (Awanashi-kobo) is a GMO organism.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is a natural mutation where cells don't stick to bubbles. It is NOT genetically modified.",
+      "imagePath": null
+    },
+    {
+      "question": "Kyokai No. 601 is the foamless version of No. 6.",
+      "isCorrect": true,
+      "explanation": "Correct. The suffix '01' often denotes foamless (e.g., 701, 901).",
+      "imagePath": null
+    },
+    {
+      "question": "Washing rice reduces the Potassium content.",
+      "isCorrect": true,
+      "explanation": "Correct. Potassium is water-soluble and washes away.",
+      "imagePath": null
+    },
+    {
+      "question": "Soaking rice increases the Calcium content.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Minerals usually leach OUT of the rice during soaking, they don't increase unless the water is extremely hard.",
+      "imagePath": null
+    },
+    {
+      "question": "A 'Shubo' with high Nitrite concentration will instantly kill all yeast.",
+      "isCorrect": false,
+      "explanation": "Incorrect. High nitrite inhibits/suppresses yeast activity, but the phase mainly targets unwanted microbes. Yeast survives and takes over later.",
+      "imagePath": null
+    },
+    {
+      "question": "TCA can be transferred to Sake from wooden shipping pallets.",
+      "isCorrect": true,
+      "explanation": "Correct. Atmospheric contamination is possible.",
+      "imagePath": null
+    },
+    {
+      "question": "Activated carbon can strip Ginjo aroma compounds.",
+      "isCorrect": true,
+      "explanation": "Correct. Excessive use can reduce fruity esters, including ethyl caproate and isoamyl acetate.",
+      "imagePath": null
+    },
+    {
+      "question": "The threshold for perceiving Hiochi odor is very high.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Humans are extremely sensitive to Hiochi smell (very low threshold).",
+      "imagePath": null
+    },
+    {
+      "question": "Soaking time (Shinseki) is determined by water temperature, rice moisture, and polishing ratio.",
+      "isCorrect": true,
+      "explanation": "Correct. Humidity is less of a direct factor compared to these.",
+      "imagePath": null
+    },
+    {
+      "question": "In 'Oigatsuo', bonito flakes are added to Sake.",
+      "isCorrect": false,
+      "explanation": "Incorrect. 'Oigatsuo' is a cooking term. In Sake, 'Oimizu' is adding water.",
+      "imagePath": null
+    },
+    {
+      "question": "Measurements of Sake Meter Value are taken at 15°C.",
+      "isCorrect": true,
+      "explanation": "Correct. Temperature affects density, so 15°C is the standard calibration.",
+      "imagePath": null
+    },
+    {
+      "question": "If Sake is measured at 20°C (without correction), the SMV will appear higher (drier) than it really is.",
+      "isCorrect": true,
+      "explanation": "Correct. Liquid expands and becomes lighter at higher temps.",
+      "imagePath": null
+    },
+    {
+      "question": "Organic acids in Sake are mainly Citric and Acetic acid.",
+      "isCorrect": false,
+      "explanation": "Incorrect. They are mainly Succinic, Malic, and Lactic acids.",
+      "imagePath": null
+    },
+    {
+      "question": "Polished rice has higher water content than brown rice.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Frictional heat dries the rice out. It must re-absorb moisture (Karashi).",
+      "imagePath": null
+    },
+    {
+      "question": "Akita-sake-komachi is known for high protein content.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is prized for low protein and high solubility.",
+      "imagePath": null
+    },
+    {
+      "question": "Reductive aroma in Sake is often described as 'Rotten Egg' or 'Onion'.",
+      "isCorrect": true,
+      "explanation": "Correct. Hydrogen Sulfide (H2S) or Mercaptans.",
+      "imagePath": null
+    },
+    {
+      "question": "Copper tools are used in Sake brewing to remove sulfur.",
+      "isCorrect": false,
+      "explanation": "Incorrect. While copper removes sulfur in wine, in Sake it is strictly avoided because it promotes oxidation and browning.",
+      "imagePath": null
+    },
+    {
+      "question": "Pressing Sake with a centrifuge is called 'Enshin-bunri'.",
+      "isCorrect": true,
+      "explanation": "Correct. It separates liquid and lees using centrifugal force, avoiding pressure.",
+      "imagePath": null
+    },
+    {
+      "question": "The 'Kurabito' responsible for Koji making is called 'Koji-ya'.",
+      "isCorrect": true,
+      "explanation": "Correct. The head of the Koji department.",
+      "imagePath": null
+    },
+    {
+      "question": "The 'Kurabito' responsible for the yeast starter is called 'Moto-ya'.",
+      "isCorrect": true,
+      "explanation": "Correct.",
+      "imagePath": null
+    },
+    {
+      "question": "The 'Kashira' is the second-in-command after the Toji.",
+      "isCorrect": true,
+      "explanation": "Correct. They manage the daily flow of the workers.",
+      "imagePath": null
+    },
+    {
+      "question": "A 'Punt' (indentation) in a bottle is a standard feature for collecting Sake sediment.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Punts are common in wine bottles. Sake bottles typically have flat bottoms, though wine-shaped bottles are used for modern sake.",
+      "imagePath": null
+    },
+    {
+      "question": "Oxidation of polyphenols turns Sake green.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It turns Sake brown/amber.",
+      "imagePath": null
+    },
+    {
+      "question": "Sake yeast is facultatively anaerobic.",
+      "isCorrect": true,
+      "explanation": "Correct. It can survive with or without oxygen (switching metabolism).",
+      "imagePath": null
+    },
+    {
+      "question": "Glutamic acid is the most abundant amino acid in Sake.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Arginine or Alanine are often higher, though Glutamate is key for taste.",
+      "imagePath": null
+    },
+    {
+      "question": "Hardness of water in Japan is generally lower than in Europe.",
+      "isCorrect": true,
+      "explanation": "Correct. Japanese water is mostly soft; European water is often hard.",
+      "imagePath": null
+    },
+    {
+      "question": "Soft water fermentation is also known as 'Akita-style'.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is 'Hiroshima-style'. Akita is cold climate brewing.",
+      "imagePath": null
+    }
+  ],
+  "part6": [
+    {
+      "question": "The 'Kyubetsu-seido' (Grading System of Special/1st/2nd Grade) was abolished in 1992.",
+      "isCorrect": true,
+      "explanation": "Correct. It was replaced by the current system (Junmai, Ginjo, etc.) based on production methods.",
+      "imagePath": null
+    },
+    {
+      "question": "In the Edo period, Sake was often brewed year-round.",
+      "isCorrect": true,
+      "explanation": "Correct. Until the shogunate restricted brewing to winter (Kan-zukuri) to save rice.",
+      "imagePath": null
+    },
+    {
+      "question": "The vertical rice polishing machine was invented in the Meiji Period.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It was invented in the Showa Period (1933). Before that, water mills were used.",
+      "imagePath": null
+    },
+    {
+      "question": "The Yamahai method was invented in 1909.",
+      "isCorrect": true,
+      "explanation": "Correct. By the National Research Institute of Brewing.",
+      "imagePath": null
+    },
+    {
+      "question": "Sokujo-moto was invented BEFORE Yamahai.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Sokujo was invented around 1910, just after Yamahai (1909).",
+      "imagePath": null
+    },
+    {
+      "question": "Home brewing (Doburoku) was banned in Japan in 1899.",
+      "isCorrect": true,
+      "explanation": "Correct. To secure tax revenue.",
+      "imagePath": null
+    },
+    {
+      "question": "To be legally 'Seishu', the beverage must be filtered.",
+      "isCorrect": true,
+      "explanation": "Correct. 'Kosu' (filtration/pressing) is a mandatory step in the tax definition. Doburoku is not Seishu.",
+      "imagePath": null
+    },
+    {
+      "question": "The National Research Institute of Brewing (NRIB) was established in 1904.",
+      "isCorrect": true,
+      "explanation": "Correct. Originally under the Ministry of Finance.",
+      "imagePath": null
+    },
+    {
+      "question": "Barrel-aged Sake (Taruzake) was the standard shipping method in the Edo period.",
+      "isCorrect": true,
+      "explanation": "Correct. Glass bottles became standard much later (Meiji/Taisho).",
+      "imagePath": null
+    },
+    {
+      "question": "'San-san-kudo' is a Sake drinking ritual at funerals.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is a wedding ritual (exchanging cups).",
+      "imagePath": null
+    },
+    {
+      "question": "Toso is a spiced Sake drunk to ward off evil spirits at New Year.",
+      "isCorrect": true,
+      "explanation": "Correct. It contains medicinal herbs.",
+      "imagePath": null
+    },
+    {
+      "question": "Omiki is Sake offered to gods in Shinto rituals.",
+      "isCorrect": true,
+      "explanation": "Correct.",
+      "imagePath": null
+    },
+    {
+      "question": "'Kagami-biraki' is the ritual of breaking the lid of a Sake barrel.",
+      "isCorrect": true,
+      "explanation": "Correct. Performed at celebrations.",
+      "imagePath": null
+    },
+    {
+      "question": "The 'Sake Samurai' organization is based in London.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is based in Japan, though they have events globally (London is the IWC venue).",
+      "imagePath": null
+    },
+    {
+      "question": "IWC stands for International Wine Challenge.",
+      "isCorrect": true,
+      "explanation": "Correct. It has a prestigious Sake category.",
+      "imagePath": null
+    },
+    {
+      "question": "The largest Sake brewery in Japan is in Niigata.",
+      "isCorrect": false,
+      "explanation": "Incorrect. The largest breweries (Hakutsuru, etc.) are in Hyogo (Nada).",
+      "imagePath": null
+    },
+    {
+      "question": "Kyoto (Fushimi) is the second-largest Sake production region.",
+      "isCorrect": true,
+      "explanation": "Correct. After Hyogo.",
+      "imagePath": null
+    },
+    {
+      "question": "Niigata has the highest NUMBER of breweries of any prefecture.",
+      "isCorrect": true,
+      "explanation": "Correct. Though Hyogo produces more volume.",
+      "imagePath": null
+    },
+    {
+      "question": "'Saka-bayashi' is another name for Sugidama.",
+      "isCorrect": true,
+      "explanation": "Correct.",
+      "imagePath": null
+    },
+    {
+      "question": "Historically, women were forbidden from entering the brewery.",
+      "isCorrect": true,
+      "explanation": "Correct. This 'Nyonin-kinsei' taboo has largely disappeared today.",
+      "imagePath": null
+    },
+    {
+      "question": "Miyamizu was discovered in the Edo period (1840).",
+      "isCorrect": true,
+      "explanation": "Correct. By Tazaemon Yamamura.",
+      "imagePath": null
+    },
+    {
+      "question": "Pasteurization (Hi-ire) was recorded in Japan before Louis Pasteur discovered it.",
+      "isCorrect": true,
+      "explanation": "Correct. Recorded in the 'Tamon-in Nikki' (1560s), 300 years before Pasteur.",
+      "imagePath": null
+    },
+    {
+      "question": "The 'Tamon-in Nikki' describes a method similar to pasteurization.",
+      "isCorrect": true,
+      "explanation": "Correct. It is a monk's diary from the Muromachi period.",
+      "imagePath": null
+    },
+    {
+      "question": "Kan-zukuri (Winter Brewing) became the law in the Edo period.",
+      "isCorrect": true,
+      "explanation": "Correct. To ensure quality and rice supply stability.",
+      "imagePath": null
+    },
+    {
+      "question": "'Hashira-jochu' was an Edo period technique of adding alcohol to Sake.",
+      "isCorrect": true,
+      "explanation": "Correct. To prevent spoilage and lighten flavor (ancestor of Aruten).",
+      "imagePath": null
+    },
+    {
+      "question": "Salicylic acid was used as a preservative until it was banned in 1969.",
+      "isCorrect": true,
+      "explanation": "Correct. It was replaced by strict hygiene and pasteurization.",
+      "imagePath": null
+    },
+    {
+      "question": "Wooden tanks (Kioke) are currently illegal.",
+      "isCorrect": false,
+      "explanation": "Incorrect. They are legal and seeing a revival, though stainless steel is standard.",
+      "imagePath": null
+    },
+    {
+      "question": "The 'Sake Service Institute' (SSI) certifies Kikisake-shi.",
+      "isCorrect": true,
+      "explanation": "Correct.",
+      "imagePath": null
+    },
+    {
+      "question": "J.S.A. stands for Japan Sake Association.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Japan Sommelier Association.",
+      "imagePath": null
+    },
+    {
+      "question": "The 'Decree of the brewage of Sake for home use' (Doburoku Special Zone) allows restaurants to brew sake.",
+      "isCorrect": true,
+      "explanation": "Correct. In designated 'Tokku' zones, small-scale brewing is permitted under strict rules.",
+      "imagePath": null
+    },
+    {
+      "question": "Export value of Sake exceeded 40 billion yen in 2021.",
+      "isCorrect": true,
+      "explanation": "Correct. It has been growing rapidly (As of 2021/2022 stats).",
+      "imagePath": null
+    },
+    {
+      "question": "The USA imports the most Sake by VOLUME.",
+      "isCorrect": true,
+      "explanation": "Correct (As of recent years).",
+      "imagePath": null
+    },
+    {
+      "question": "Hong Kong or China often imports the most Sake by VALUE.",
+      "isCorrect": true,
+      "explanation": "Correct. They buy high-end premium Sake (As of recent years).",
+      "imagePath": null
+    },
+    {
+      "question": "'Izakaya' originated from sake shops that allowed drinking on premises.",
+      "isCorrect": true,
+      "explanation": "Correct. 'I-zakaya' means 'Stay-Sake-Shop'.",
+      "imagePath": null
+    },
+    {
+      "question": "'Kaku-uchi' refers to drinking at a liquor store.",
+      "isCorrect": true,
+      "explanation": "Correct. A casual standing style.",
+      "imagePath": null
+    },
+    {
+      "question": "Choko cups usually hold 180ml.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Choko are small (30-60ml). A 'Go' is 180ml.",
+      "imagePath": null
+    },
+    {
+      "question": "'O-shaku' is the custom of pouring drinks for others.",
+      "isCorrect": true,
+      "explanation": "Correct.",
+      "imagePath": null
+    },
+    {
+      "question": "Sake brewing was originally performed by shrine maidens.",
+      "isCorrect": true,
+      "explanation": "Correct. 'Kuchikamizake' (Chewing sake) is an ancient origin.",
+      "imagePath": null
+    },
+    {
+      "question": "Yeast was scientifically identified in the Edo period.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It was identified in the Meiji period with Western science.",
+      "imagePath": null
+    },
+    {
+      "question": "Seishu is defined as alcohol containing less than 1% extract.",
+      "isCorrect": false,
+      "explanation": "Incorrect. That defines other spirits. Seishu has specific extract requirements, usually higher.",
+      "imagePath": null
+    },
+    {
+      "question": "In 2020, traditional Sake brewing was added to UNESCO Intangible Cultural Heritage.",
+      "isCorrect": false,
+      "explanation": "Incorrect. 'Traditional knowledge and skills of sake-making' was inscribed in December 2024.",
+      "imagePath": null
+    },
+    {
+      "question": "Geographical Indications (GI) for liquor are managed by the Ministry of Agriculture.",
+      "isCorrect": false,
+      "explanation": "Incorrect. They are managed by the National Tax Agency (NTA).",
+      "imagePath": null
+    },
+    {
+      "question": "Adding sugars to Futsushu is illegal.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is legal for Futsushu (Standard Sake) to add sugars/acid.",
+      "imagePath": null
+    },
+    {
+      "question": "Junmai Sake must have a rice polishing ratio of 70% or less.",
+      "isCorrect": false,
+      "explanation": "Incorrect. The 70% rule for Junmai was abolished. It just needs to use only rice/koji and display the ratio.",
+      "imagePath": null
+    },
+    {
+      "question": "Sake is brewed using a 'Single Parallel Fermentation'.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is 'Multiple Parallel Fermentation'.",
+      "imagePath": null
+    },
+    {
+      "question": "'Heisei' era yeast strains are generally known for low acidity.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Recent trends (Reiwa/late Heisei) often focus on higher acidity and complexity.",
+      "imagePath": null
+    },
+    {
+      "question": "The 'Sake' character (Kanji) is made of 'Water' and 'Bird'.",
+      "isCorrect": false,
+      "explanation": "Incorrect. It is 'Water' (Sanzui) and 'Wine jar/酉' (Tori/Hiyomi). Not literally 'bird'.",
+      "imagePath": null
+    },
+    {
+      "question": "Sake production is found in all 47 prefectures of Japan.",
+      "isCorrect": true,
+      "explanation": "Correct. Even Okinawa has Sake breweries (though famous for Awamori).",
+      "imagePath": null
+    },
+    {
+      "question": "The largest number of Toji comes from the Hiroshima guild.",
+      "isCorrect": false,
+      "explanation": "Incorrect. Nanbu (Iwate) is generally the largest guild.",
+      "imagePath": null
+    },
+    {
+      "question": "'Nomihodai' means 'All you can drink'.",
+      "isCorrect": true,
+      "explanation": "Correct. A common system in Izakaya.",
+      "imagePath": null
+    }
+  ]
+}

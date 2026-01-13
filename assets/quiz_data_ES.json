@@ -1,0 +1,1768 @@
+{
+  "part1": [
+    {
+      "question": "Yamadanishiki se clasifica como una variedad de 'Maduración Tardía' (Okute).",
+      "isCorrect": true,
+      "explanation": "Correcto. Requiere una temporada de crecimiento larga y se cosecha en octubre.",
+      "imagePath": null
+    },
+    {
+      "question": "Gohyakumangoku se clasifica como una variedad de 'Maduración Tardía'.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es una variedad de 'Maduración Temprana' (Wase), cosechada en agosto/septiembre.",
+      "imagePath": null
+    },
+    {
+      "question": "Miyamanishiki se cultiva principalmente en regiones del norte como Nagano y Akita.",
+      "isCorrect": true,
+      "explanation": "Correcto. Es altamente resistente al frío.",
+      "imagePath": null
+    },
+    {
+      "question": "Omachi es una variedad de cepa pura descubierta en la prefectura de Okayama.",
+      "isCorrect": true,
+      "explanation": "Correcto. Es una de las pocas variedades no híbridas que todavía se usan.",
+      "imagePath": null
+    },
+    {
+      "question": "Yamadanishiki fue creado cruzando Yamadabo y Wataribune.",
+      "isCorrect": true,
+      "explanation": "Correcto. Este cruce tuvo lugar en Hyogo en 1923.",
+      "imagePath": null
+    },
+    {
+      "question": "Las plantas de arroz para Sake son generalmente más bajas que las plantas de arroz de mesa.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Las plantas de arroz para Sake son más altas (100-150cm), lo que las hace propensas al encamado.",
+      "imagePath": null
+    },
+    {
+      "question": "El encamado (caída de la planta) afecta negativamente la calidad del arroz al inhibir la translocación de nutrientes.",
+      "isCorrect": true,
+      "explanation": "Correcto. Detiene el flujo de almidón al grano y puede causar granos inmaduros.",
+      "imagePath": null
+    },
+    {
+      "question": "Un gran rango de temperatura diurna (diferencia día/noche) ayuda a que los granos de arroz crezcan más grandes.",
+      "isCorrect": true,
+      "explanation": "Correcto. Las noches frescas reducen la respiración de la planta, conservando el almidón.",
+      "imagePath": null
+    },
+    {
+      "question": "El Shinpaku se forma debido al empaquetamiento suelto del almidón en el centro del grano.",
+      "isCorrect": true,
+      "explanation": "Correcto. Los vacíos reflejan la luz, apareciendo blanco (opaco).",
+      "imagePath": null
+    },
+    {
+      "question": "Koshitanrei es un cruce entre Yamadanishiki y Omachi.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es un cruce entre Yamadanishiki y Gohyakumangoku (desarrollado en Niigata).",
+      "imagePath": null
+    },
+    {
+      "question": "El peso ideal para 1,000 granos (Senryu-ju) de arroz de Sake premium es superior a 25g.",
+      "isCorrect": true,
+      "explanation": "Correcto. El arroz de mesa estándar suele ser de 20-22g.",
+      "imagePath": null
+    },
+    {
+      "question": "El arroz agrietado (Doware-mai) durante el pulido es causado por secado rápido o calentamiento.",
+      "isCorrect": true,
+      "explanation": "Correcto. Se requiere un manejo cuidadoso del calor por fricción.",
+      "imagePath": null
+    },
+    {
+      "question": "El Pulido Plano (Henpei Seimai) elimina las proteínas más eficientemente que el Pulido Esferoidal.",
+      "isCorrect": true,
+      "explanation": "Correcto. Sigue la forma del grano, preservando la longitud mientras pule el ancho.",
+      "imagePath": null
+    },
+    {
+      "question": "El nitrógeno en el suelo es esencial para el arroz bajo en proteínas.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Demasiado fertilizante de nitrógeno AUMENTA el contenido de proteínas en el arroz, lo cual no es deseable.",
+      "imagePath": null
+    },
+    {
+      "question": "Dewasansan es el arroz insignia de la prefectura de Yamagata.",
+      "isCorrect": true,
+      "explanation": "Correcto. Usado para la certificación 'Junmai Ginjo Dewasansan'.",
+      "imagePath": null
+    },
+    {
+      "question": "Akaita-komachi es una famosa variedad de arroz de Sake.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Akita-sake-komachi es el nombre correcto.",
+      "imagePath": null
+    },
+    {
+      "question": "El agua dura promueve una fermentación fuerte y rápida.",
+      "isCorrect": true,
+      "explanation": "Correcto. Minerales como K, Mg y P ayudan al metabolismo de la levadura.",
+      "imagePath": null
+    },
+    {
+      "question": "El agua Miyamizu es rica en Fósforo y Potasio.",
+      "isCorrect": true,
+      "explanation": "Correcto. Se considera 'Agua Dura' en el contexto de la elaboración de Sake.",
+      "imagePath": null
+    },
+    {
+      "question": "Los métodos de elaboración con agua blanda (Nansui-jikomi) se perfeccionaron en Hiroshima.",
+      "isCorrect": true,
+      "explanation": "Correcto. Por Senzaburo Miura, implicando fermentación a baja temperatura.",
+      "imagePath": null
+    },
+    {
+      "question": "El hierro hace que el Sake se oscurezca y desarrolle un olor a óxido.",
+      "isCorrect": true,
+      "explanation": "Correcto. Reacciona con la Deferriferrichrisina (producida por el Koji) para volverse marrón.",
+      "imagePath": null
+    },
+    {
+      "question": "El manganeso en el agua vuelve el Sake turbio cuando se expone a la luz UV.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El manganeso no es deseable porque puede acelerar el deterioro/decoloración inducido por la luz (y olores desagradables relacionados) en lugar de simplemente hacer que el Sake sea 'turbio'.",
+      "imagePath": null
+    },
+    {
+      "question": "El tiempo de remojo para el arroz Daiginjo se mide en minutos.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. A menudo se mide en segundos.",
+      "imagePath": null
+    },
+    {
+      "question": "El ratio objetivo de absorción de agua para la cocción al vapor de Daiginjo es de alrededor del 33%.",
+      "isCorrect": true,
+      "explanation": "Correcto. Generalmente alrededor del 30% (a menudo ~28–33%, dependiendo del pulido y el estilo).",
+      "imagePath": null
+    },
+    {
+      "question": "Koshi-hikari se usa ampliamente para Sake Ginjo premium.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es un arroz de mesa. Aunque se usa para Futsushu, rara vez se usa para Ginjo premium.",
+      "imagePath": null
+    },
+    {
+      "question": "Ginpu es una variedad de arroz cultivada en Hokkaido.",
+      "isCorrect": true,
+      "explanation": "Correcto. Adecuado para el clima frío.",
+      "imagePath": null
+    },
+    {
+      "question": "El cultivo Aibugamo evita el uso de herbicidas.",
+      "isCorrect": true,
+      "explanation": "Correcto. Los patos comen las malas hierbas.",
+      "imagePath": null
+    },
+    {
+      "question": "'Tokuto' (Grado Especial) es el grado de inspección más alto.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. 'Tokujo' (Grado Especial Superior) es más alto que Tokuto.",
+      "imagePath": null
+    },
+    {
+      "question": "Las mallas de clasificación de granos de arroz (Furui) para arroz de Sake tienen 1.7mm de ancho.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Típicamente son de 2.0mm o más grandes para arroz premium (ej. Yamadanishiki a menudo usa 2.2mm).",
+      "imagePath": null
+    },
+    {
+      "question": "El alto contenido de lípidos en el arroz conduce a precursores de aroma envejecido (Hine-ka).",
+      "isCorrect": true,
+      "explanation": "Correcto. Los ácidos grasos se descomponen en aromas ofensivos.",
+      "imagePath": null
+    },
+    {
+      "question": "El Potasio (K) acelera la fermentación.",
+      "isCorrect": true,
+      "explanation": "Correcto. Promueve el crecimiento de la levadura.",
+      "imagePath": null
+    },
+    {
+      "question": "El pulido del arroz genera calor, lo que puede agrietar el arroz.",
+      "isCorrect": true,
+      "explanation": "Correcto. El arroz debe enfriarse durante el proceso.",
+      "imagePath": null
+    },
+    {
+      "question": "El Nuka (salvado) se separa en 'Aka-nuka' y 'Shiro-nuka'.",
+      "isCorrect": true,
+      "explanation": "Correcto. Aka-nuka es la capa externa (fertilizante), Shiro-nuka es la interna (comida/cosméticos).",
+      "imagePath": null
+    },
+    {
+      "question": "El Shinpaku tiene baja absorción de agua.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Su estructura porosa absorbe agua muy fácilmente.",
+      "imagePath": null
+    },
+    {
+      "question": "Yamadanishiki es susceptible al encamado debido a su tallo alto.",
+      "isCorrect": true,
+      "explanation": "Correcto. Es difícil de cultivar.",
+      "imagePath": null
+    },
+    {
+      "question": "Gohyakumangoku generalmente produce un Sake limpio y seco.",
+      "isCorrect": true,
+      "explanation": "Correcto. Debido a sus propiedades físicas, se disuelve limpiamente.",
+      "imagePath": null
+    },
+    {
+      "question": "Omachi a menudo produce Sake con un perfil de sabor amplio, terroso y herbal.",
+      "isCorrect": true,
+      "explanation": "Correcto. A menudo descrito como con 'profundidad'.",
+      "imagePath": null
+    },
+    {
+      "question": "Kame-no-o es una variedad híbrida moderna.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es una cepa pura ancestral (ancestro de muchas variedades).",
+      "imagePath": null
+    },
+    {
+      "question": "El uso de 'Absorción Limitada de Agua' tiene como objetivo evitar que el arroz se vuelva demasiado blando.",
+      "isCorrect": true,
+      "explanation": "Correcto. El arroz blando (empapado) se derrite demasiado rápido en la mezcla.",
+      "imagePath": null
+    },
+    {
+      "question": "Usar vapor más seco (menos húmedo) ayuda a evitar el arroz empapado.",
+      "isCorrect": true,
+      "explanation": "Correcto. La cocción al vapor de alta calidad (produciendo arroz con exterior duro, interior suave) requiere un control estricto de la humedad.",
+      "imagePath": null
+    },
+    {
+      "question": "Enfriar el arroz después de la cocción al vapor se llama 'Horei'.",
+      "isCorrect": true,
+      "explanation": "Correcto. Lleva el arroz a la temperatura objetivo para Koji o Moromi.",
+      "imagePath": null
+    }
+  ],
+  "part2": [
+    {
+      "question": "Aspergillus oryzae es el nombre científico del Koji Amarillo.",
+      "isCorrect": true,
+      "explanation": "Correcto. El moho estándar para Sake.",
+      "imagePath": null
+    },
+    {
+      "question": "La enzima alfa-amilasa convierte el almidón en glucosa.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. La alfa-amilasa licúa el almidón (dextrinas). La glucoamilasa crea glucosa.",
+      "imagePath": null
+    },
+    {
+      "question": "La glucoamilasa es la enzima responsable del dulzor.",
+      "isCorrect": true,
+      "explanation": "Correcto. Descompone las dextrinas en unidades individuales de glucosa.",
+      "imagePath": null
+    },
+    {
+      "question": "La enzima proteasa descompone las proteínas en aminoácidos.",
+      "isCorrect": true,
+      "explanation": "Correcto. Responsable del Umami y la Acidez.",
+      "imagePath": null
+    },
+    {
+      "question": "El Koji So-haze (Total) está cubierto completamente de moho y se usa para Ginjo.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. So-haze es potente y se usa para Junmai/Futsu. Ginjo usa Tsuki-haze.",
+      "imagePath": null
+    },
+    {
+      "question": "El Koji Tsuki-haze (Moteado) tiene moho penetrando profundamente en el núcleo.",
+      "isCorrect": true,
+      "explanation": "Correcto. Proporciona un suministro controlado y constante de azúcar.",
+      "imagePath": null
+    },
+    {
+      "question": "La elaboración de Koji toma aproximadamente 48 horas.",
+      "isCorrect": true,
+      "explanation": "Correcto. Tiempo estándar. El Koji para Ginjo puede tomar más tiempo (50+ horas).",
+      "imagePath": null
+    },
+    {
+      "question": "Tokoko es la primera etapa de la elaboración de Koji donde se espolvorean las esporas.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. La etapa de espolvoreo de esporas/mezcla inicial se llama comúnmente 'Tanekiri' y/o 'Tokomomi', no 'Tokoko'.",
+      "imagePath": null
+    },
+    {
+      "question": "Mori es la etapa donde el Koji se rompe y se organiza en cajas/montículos.",
+      "isCorrect": true,
+      "explanation": "Correcto. Generalmente se hace alrededor de las 24 horas.",
+      "imagePath": null
+    },
+    {
+      "question": "De-koji es la etapa final cuando el Koji se saca de la habitación.",
+      "isCorrect": true,
+      "explanation": "Correcto. Luego se enfría (Deguchi) para detener el crecimiento.",
+      "imagePath": null
+    },
+    {
+      "question": "El Shubo (Pie de cuba) tiene como objetivo producir un cultivo puro de Koji.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El Shubo tiene como objetivo producir LEVADURA.",
+      "imagePath": null
+    },
+    {
+      "question": "Sokujo-moto tarda unos 14 días en completarse.",
+      "isCorrect": true,
+      "explanation": "Correcto.",
+      "imagePath": null
+    },
+    {
+      "question": "Kimoto usa 'Yama-oroshi' (maceración) para exponer el almidón a enzimas naturales.",
+      "isCorrect": true,
+      "explanation": "Correcto. Esto acelera la licuefacción en condiciones frías.",
+      "imagePath": null
+    },
+    {
+      "question": "Yamahai se basa en la 'disolución enzimática' en lugar de la maceración física.",
+      "isCorrect": true,
+      "explanation": "Correcto. Introducido en 1909.",
+      "imagePath": null
+    },
+    {
+      "question": "En Kimoto, las bacterias reductoras de nitrato convierten los nitratos en nitritos.",
+      "isCorrect": true,
+      "explanation": "Correcto. Esta 'Fase de Nitrito' mata la levadura salvaje y las bacterias no deseadas.",
+      "imagePath": null
+    },
+    {
+      "question": "Las bacterias del ácido láctico aparecen después de la Fase de Nitrito en Kimoto.",
+      "isCorrect": true,
+      "explanation": "Correcto. Generan ácido láctico, que eventualmente neutraliza el nitrito.",
+      "imagePath": null
+    },
+    {
+      "question": "La levadura se añade al Kimoto al principio.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. La levadura se añade (o aparece naturalmente) solo DESPUÉS de que el ácido haya esterilizado la mezcla.",
+      "imagePath": null
+    },
+    {
+      "question": "La Levadura Kyokai No. 7 fue descubierta en la bodega Masumi (Nagano).",
+      "isCorrect": true,
+      "explanation": "Correcto. Tiene un perfil clásico y confiable (menos agresivamente aromática que algunas levaduras modernas especializadas en ginjo).",
+      "imagePath": null
+    },
+    {
+      "question": "La Levadura Kyokai No. 9 fue descubierta en el Centro de Investigación de Sake de Kumamoto.",
+      "isCorrect": true,
+      "explanation": "Correcto. Conocida como 'Levadura de Kumamoto', crucial para Ginjo.",
+      "imagePath": null
+    },
+    {
+      "question": "Kyokai No. 6 es la levadura más antigua todavía en uso, de Aramasa.",
+      "isCorrect": true,
+      "explanation": "Correcto. Es una levadura tolerante al frío.",
+      "imagePath": null
+    },
+    {
+      "question": "No. 1801 es una levadura conocida por producir alto Acetato de Isoamilo.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. No. 1801 es famosa por alto aroma a Caproato de Etilo (Manzana), no principalmente Acetato de Isoamilo.",
+      "imagePath": null
+    },
+    {
+      "question": "El Caproato de Etilo da un aroma a Plátano.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Caproato de Etilo = Manzana/Pera. Acetato de Isoamilo = Plátano/Melón.",
+      "imagePath": null
+    },
+    {
+      "question": "El Acetato de Isoamilo da un aroma a Plátano.",
+      "isCorrect": true,
+      "explanation": "Correcto.",
+      "imagePath": null
+    },
+    {
+      "question": "Las cepas de levadura resistentes a la cerulenina producen mayor aroma Ginjo.",
+      "isCorrect": true,
+      "explanation": "Correcto. Producen menos ácidos grasos, impulsando la producción de ésteres.",
+      "imagePath": null
+    },
+    {
+      "question": "La alta densidad de levadura en Shubo es de alrededor de 100 millones de células por gramo.",
+      "isCorrect": true,
+      "explanation": "Correcto (10^8). Necesario para dominar la mezcla principal.",
+      "imagePath": null
+    },
+    {
+      "question": "El pH de la mezcla principal (Moromi) es típicamente alrededor de 3.0.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Generalmente es alrededor de 4.0 - 4.5.",
+      "imagePath": null
+    },
+    {
+      "question": "Sokujo-moto añade ácido láctico para bajar el pH y esterilizar.",
+      "isCorrect": true,
+      "explanation": "Correcto. Se salta la fase bacteriana natural.",
+      "imagePath": null
+    },
+    {
+      "question": "Ko-on Toka Moto (Sacarificación a Alta Temp) es el método de iniciador más rápido.",
+      "isCorrect": true,
+      "explanation": "Correcto. Usa calor de 55-60°C para esterilizar y sacarificar rápidamente.",
+      "imagePath": null
+    },
+    {
+      "question": "Sotmai se refiere al arroz usado para hacer Koji.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es 'Koji-mai'. 'Sotmai' no es un término estándar.",
+      "imagePath": null
+    },
+    {
+      "question": "Kakemai es el arroz añadido directamente a la mezcla (no hecho Koji).",
+      "isCorrect": true,
+      "explanation": "Correcto. Proporciona la mayor parte del almidón.",
+      "imagePath": null
+    },
+    {
+      "question": "Aruten (Adición de Alcohol) se hace generalmente cuando el Baumé es negativo.",
+      "isCorrect": true,
+      "explanation": "Correcto. Al final de la fermentación.",
+      "imagePath": null
+    },
+    {
+      "question": "La fermentación a baja temperatura se usa para ralentizar la fermentación y preservar el delicado perfil de aroma/éster.",
+      "isCorrect": true,
+      "explanation": "Correcto. Las altas temperaturas eliminarían los aromas volátiles.",
+      "imagePath": null
+    },
+    {
+      "question": "Tome-zoe es la mayor adición de arroz/agua en Sandan-jikomi.",
+      "isCorrect": true,
+      "explanation": "Correcto. Suele ser el doble del tamaño de Naka-zoe.",
+      "imagePath": null
+    },
+    {
+      "question": "4MMP es un compuesto responsable del aroma a Moscatel/Pomelo.",
+      "isCorrect": true,
+      "explanation": "Correcto. Encontrado en algunas levaduras modernas y arroz bajo en glutelina.",
+      "imagePath": null
+    },
+    {
+      "question": "El diacetilo da al Sake un olor a yogur/lácteo.",
+      "isCorrect": true,
+      "explanation": "Correcto. A menudo considerado un defecto (Tsuwari-ka) si es demasiado fuerte.",
+      "imagePath": null
+    },
+    {
+      "question": "La levadura muere naturalmente cuando el alcohol alcanza el 10%.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. La levadura de Sake es resistente y sobrevive hasta un 20% de alcohol.",
+      "imagePath": null
+    },
+    {
+      "question": "La etapa final de la elaboración de Koji implica enfriar y secar para detener el crecimiento del moho.",
+      "isCorrect": true,
+      "explanation": "Correcto. Esta etapa (De-koji/Deguchi) es crucial para fijar el equilibrio enzimático.",
+      "imagePath": null
+    },
+    {
+      "question": "La albúmina y la globulina son proteínas que se encuentran en el arroz.",
+      "isCorrect": true,
+      "explanation": "Correcto. Se descomponen en aminoácidos.",
+      "imagePath": null
+    },
+    {
+      "question": "El Koji Blanco (Aspergillus kawachii) produce grandes cantidades de Ácido Cítrico.",
+      "isCorrect": true,
+      "explanation": "Correcto. Usado para Shochu y algunos Sakes ácidos modernos.",
+      "imagePath": null
+    },
+    {
+      "question": "Baumé (Bo-me) es una medida de Alcohol.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Mide la Gravedad Específica (densidad), indicando los niveles de azúcar.",
+      "imagePath": null
+    },
+    {
+      "question": "A medida que avanza la fermentación, el valor Baumé baja.",
+      "isCorrect": true,
+      "explanation": "Correcto. El azúcar se convierte en alcohol (que es más ligero que el agua).",
+      "imagePath": null
+    },
+    {
+      "question": "El Koji Negro produce Ácido Cítrico.",
+      "isCorrect": true,
+      "explanation": "Correcto. Es el ancestro del Koji Blanco.",
+      "imagePath": null
+    },
+    {
+      "question": "Cel-24 es una cepa de levadura de la prefectura de Kochi.",
+      "isCorrect": true,
+      "explanation": "Correcto. Conocida por un aroma afrutado extremadamente alto (manzana/piña).",
+      "imagePath": null
+    },
+    {
+      "question": "M310 es una cepa de levadura de Ibaraki.",
+      "isCorrect": true,
+      "explanation": "Correcto. Una mutación de la levadura No. 10.",
+      "imagePath": null
+    },
+    {
+      "question": "La Levadura de Flores (Hana Kobo) fue aislada por la Universidad de Agricultura de Tokio.",
+      "isCorrect": true,
+      "explanation": "Correcto. Aislada de varias flores (Abelia, Begonia, etc.).",
+      "imagePath": null
+    },
+    {
+      "question": "Añadir agua durante la fermentación se llama 'Oi-mizu'.",
+      "isCorrect": true,
+      "explanation": "Correcto. Usado para controlar la velocidad de fermentación y la concentración de alcohol.",
+      "imagePath": null
+    },
+    {
+      "question": "El Jozo-alcohol debe ser alcohol puro al 95%.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El Jozo-alcohol es un espíritu neutro altamente rectificado; a menudo es de muy alta graduación, pero 'debe ser exactamente 95%' es demasiado estricto.",
+      "imagePath": null
+    },
+    {
+      "question": "El Sake típicamente contiene 5 veces más ácido succínico que el vino.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El ácido succínico es un ácido orgánico clave en el Sake y contribuye al umami, pero '5 veces más que el vino' no es una regla general confiable.",
+      "imagePath": null
+    },
+    {
+      "question": "La respiración de la levadura requiere Oxígeno.",
+      "isCorrect": true,
+      "explanation": "Correcto. El oxígeno es necesario para la reproducción en las primeras etapas.",
+      "imagePath": null
+    },
+    {
+      "question": "Las condiciones anaeróbicas promueven la Fermentación Alcohólica.",
+      "isCorrect": true,
+      "explanation": "Correcto. Sin oxígeno, la levadura cambia a fermentación.",
+      "imagePath": null
+    }
+  ],
+
+  "part3": [
+    {
+      "question": "La prensa 'Fune' aplica presión desde los lados usando una vejiga de aire.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Eso describe una prensa 'Yabuta' (membrana). 'Fune' es una prensa de caja vertical donde las bolsas se apilan y se prensan desde arriba.",
+      "imagePath": null
+    },
+    {
+      "question": "Fukuro-zuri (Prensado por Goteo) depende únicamente de la gravedad para separar el Sake.",
+      "isCorrect": true,
+      "explanation": "Correcto. Produce el Sake más delicado, a menudo utilizado para entradas de competición (Tobin-gakoi).",
+      "imagePath": null
+    },
+    {
+      "question": "El Carbón Activado se usa principalmente para añadir aroma al Sake.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Se usa para ELIMINAR color y aromas/sabores no deseados (afinado).",
+      "imagePath": null
+    },
+    {
+      "question": "El afinado excesivo con carbón puede despojar a un Sake de su carácter y cuerpo.",
+      "isCorrect": true,
+      "explanation": "Correcto. Esto puede resultar en un Sake delgado y acuoso.",
+      "imagePath": null
+    },
+    {
+      "question": "El compuesto principal responsable del 'Golpe de Luz' (Nikko-shu) es 3-metil-2-buteno-1-tiol (MBT).",
+      "isCorrect": true,
+      "explanation": "Correcto. Tiene un olor a mofeta o cebolla. Es el factor principal, aunque otros compuestos pueden contribuir.",
+      "imagePath": null
+    },
+    {
+      "question": "El Golpe de Luz puede ocurrir a los pocos minutos de exposición a la luz solar directa.",
+      "isCorrect": true,
+      "explanation": "Correcto. Los rayos UV desencadenan la reacción muy rápidamente.",
+      "imagePath": null
+    },
+    {
+      "question": "El 2,4,6-Tricloroanisol (TCA) causa un olor a humedad o moho.",
+      "isCorrect": true,
+      "explanation": "Correcto. Esto se conoce como 'Sabor a Corcho' (o sabor a madera en Sake).",
+      "imagePath": null
+    },
+    {
+      "question": "El diacetilo produce un aroma a mantequilla o yogur.",
+      "isCorrect": true,
+      "explanation": "Correcto. En exceso, se considera un defecto (Tsuwari-ka), a menudo vinculado a la contaminación.",
+      "imagePath": null
+    },
+    {
+      "question": "El acetaldehído da al Sake un aroma distintivo a manzana verde o hierba recién cortada.",
+      "isCorrect": true,
+      "explanation": "Correcto. Es común en Shinshu (Nuevo Sake) pero puede ser áspero en exceso.",
+      "imagePath": null
+    },
+    {
+      "question": "Sotolon es el compuesto responsable del aroma a jarabe de arce o curry en el Sake envejecido.",
+      "isCorrect": true,
+      "explanation": "Correcto. Se desarrolla durante la maduración oxidativa.",
+      "imagePath": null
+    },
+    {
+      "question": "El Sulfuro de Dimetilo (DMS) aumenta durante el envejecimiento en botella y huele a maíz o algas.",
+      "isCorrect": true,
+      "explanation": "Correcto. Es una característica clave del Sake envejecido en botella.",
+      "imagePath": null
+    },
+    {
+      "question": "La Reacción de Maillard es responsable del oscurecimiento del Sake envejecido.",
+      "isCorrect": true,
+      "explanation": "Correcto. Es la reacción entre aminoácidos y azúcares.",
+      "imagePath": null
+    },
+    {
+      "question": "La pasteurización se realiza típicamente a 60-65°C para desactivar enzimas y matar bacterias.",
+      "isCorrect": true,
+      "explanation": "Correcto. Si las enzimas permanecen activas, pueden volver el Sake dulce y desagradablemente granuloso.",
+      "imagePath": null
+    },
+    {
+      "question": "Las verdaderas bacterias 'Hiochi' son tolerantes al alcohol.",
+      "isCorrect": true,
+      "explanation": "Correcto. Pueden sobrevivir en 15-20% de alcohol, lo que las hace peligrosas para el Sake.",
+      "imagePath": null
+    },
+    {
+      "question": "Las bacterias Hiochi requieren Ácido Mevalónico para crecer.",
+      "isCorrect": true,
+      "explanation": "Correcto. El Koji produce Ácido Mevalónico, haciendo del Sake un huésped perfecto.",
+      "imagePath": null
+    },
+    {
+      "question": "Arabashiri (Primera Parte) a menudo tiene un contenido de alcohol más bajo que otras fracciones.",
+      "isCorrect": true,
+      "explanation": "Correcto. Tiende a ser más bajo en alcohol y ligeramente salvaje.",
+      "imagePath": null
+    },
+    {
+      "question": "Seme (Última Parte) es típicamente la fracción más limpia y aromática.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Seme a menudo contiene sabores desagradables y astringencia debido a la alta presión.",
+      "imagePath": null
+    },
+    {
+      "question": "La filtración por membrana puede eliminar bacterias.",
+      "isCorrect": true,
+      "explanation": "Correcto. Los filtros de 0.45 micras se usan a menudo para la filtración estéril.",
+      "imagePath": null
+    },
+    {
+      "question": "Kieselguhr (Tierra de Diatomeas) se usa para la filtración gruesa.",
+      "isCorrect": true,
+      "explanation": "Correcto. Elimina la levadura y las partículas más grandes.",
+      "imagePath": null
+    },
+    {
+      "question": "Envejecer Sake en barriles de cedro (Taru) aumenta la percepción de acidez.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Los aromas de madera a menudo enmascaran la nitidez, haciéndolo parecer más suave/dulce.",
+      "imagePath": null
+    },
+    {
+      "question": "El envejecimiento oxidativo requiere la presencia de oxígeno.",
+      "isCorrect": true,
+      "explanation": "Correcto. Esto ocurre en tanques o recipientes permeables, llevando a un color más oscuro y Sotolon.",
+      "imagePath": null
+    },
+    {
+      "question": "El envejecimiento reductivo ocurre cuando se excluye el oxígeno (ej. en botella).",
+      "isCorrect": true,
+      "explanation": "Correcto. Esto preserva el color y desarrolla aromas como DMS.",
+      "imagePath": null
+    },
+    {
+      "question": "La Pasteurización Flash calienta el Sake dentro de la botella.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Calienta el Sake en un intercambiador de calor de tubos/placas antes del embotellado.",
+      "imagePath": null
+    },
+    {
+      "question": "Nama-hine es un olor defectuoso causado por enzimas en Sake no pasteurizado.",
+      "isCorrect": true,
+      "explanation": "Correcto. Huele a malta, goma quemada o nueces (Isovaleraldehído).",
+      "imagePath": null
+    },
+    {
+      "question": "El hierro ferroso (Fe2+) se oxida fácilmente a hierro férrico (Fe3+) en presencia de oxígeno.",
+      "isCorrect": true,
+      "explanation": "Correcto. El hierro férrico causa un oscurecimiento indeseable en el Sake.",
+      "imagePath": null
+    },
+    {
+      "question": "Genshu (Sake No Diluido) debe tener un contenido de alcohol de al menos 20%.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Genshu simplemente significa que no se añadió agua; existe Genshu bajo en alcohol.",
+      "imagePath": null
+    },
+    {
+      "question": "Ori-sage implica añadir un agente de afinado para asentar las lías.",
+      "isCorrect": true,
+      "explanation": "Correcto. A veces se usan taninos de caqui o agentes de afinado proteico.",
+      "imagePath": null
+    },
+    {
+      "question": "El Sake envejecido a 15°C envejece más rápido que el Sake envejecido a 5°C.",
+      "isCorrect": true,
+      "explanation": "Correcto. Las reacciones químicas duplican su velocidad aproximadamente por cada 10°C de aumento.",
+      "imagePath": null
+    },
+    {
+      "question": "Isovaleraldehído es el componente principal del 'Mure-ka' (olor a humedad/encierro).",
+      "isCorrect": true,
+      "explanation": "Correcto. Asociado con Nama-hine.",
+      "imagePath": null
+    },
+    {
+      "question": "El Carbamato de Etilo es un carcinógeno que puede formarse en el Sake durante el almacenamiento.",
+      "isCorrect": true,
+      "explanation": "Correcto. Las bodegas buscan minimizar la urea (su precursor) para prevenir esto.",
+      "imagePath": null
+    },
+    {
+      "question": "Una prensa Yabuta es una prensa continua.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es una prensa por lotes (estilo acordeón).",
+      "imagePath": null
+    },
+    {
+      "question": "El color del Sake se mide usando la escala 'Nihonshu-do'.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El color se mide por 'Número de Color' (ej. A.O.D. a 430nm) o visualmente.",
+      "imagePath": null
+    },
+    {
+      "question": "La filtración de carbón puede corregir un Sake que es ligeramente demasiado ácido.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El carbón no puede eliminar ácidos. Elimina compuestos de color y aroma.",
+      "imagePath": null
+    },
+    {
+      "question": "El hierro férrico reacciona con polifenoles para crear un precipitado negro/turbio.",
+      "isCorrect": true,
+      "explanation": "Correcto. Por eso se evita estrictamente el hierro.",
+      "imagePath": null
+    },
+    {
+      "question": "La Gravedad Específica disminuye a medida que aumenta el alcohol.",
+      "isCorrect": true,
+      "explanation": "Correcto. El alcohol es más ligero que el agua.",
+      "imagePath": null
+    },
+    {
+      "question": "En la pasteurización, los 'puntos fríos' en la botella pueden provocar deterioro.",
+      "isCorrect": true,
+      "explanation": "Correcto. Si el centro de la botella no alcanza los 60°C+.",
+      "imagePath": null
+    },
+    {
+      "question": "La maduración hace que la textura del Sake sea más áspera.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. La maduración generalmente integra sabores y hace que la textura sea más suave/redonda.",
+      "imagePath": null
+    },
+    {
+      "question": "Los compuestos amargos en el Sake incluyen Tirosol y Triptofol.",
+      "isCorrect": true,
+      "explanation": "Correcto. Estos son alcoholes superiores derivados de aminoácidos.",
+      "imagePath": null
+    },
+    {
+      "question": "4-Vinilguaiacol (4VG) huele a clavo y es deseable en Ginjo.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Huele a clavo/humo y generalmente se considera un defecto en Ginjo (aunque aceptable en algunos estilos añejos/clásicos).",
+      "imagePath": null
+    },
+    {
+      "question": "El Sake puede reaccionar con contenedores de aluminio.",
+      "isCorrect": true,
+      "explanation": "Correcto. Las latas de aluminio para Sake están especialmente recubiertas para prevenir la corrosión.",
+      "imagePath": null
+    },
+    {
+      "question": "Los cartones de papel (Tetra Pak) protegen el Sake de la luz mejor que el vidrio verde.",
+      "isCorrect": true,
+      "explanation": "Correcto. Son opacos.",
+      "imagePath": null
+    },
+    {
+      "question": "Kasseitan es la palabra japonesa para Carbón Activado.",
+      "isCorrect": true,
+      "explanation": "Correcto.",
+      "imagePath": null
+    },
+    {
+      "question": "Olores similares al azufre pueden ser producidos por la levadura bajo estrés.",
+      "isCorrect": true,
+      "explanation": "Correcto. La falta de nitrógeno puede causar la producción de Sulfuro de Hidrógeno (huevo podrido).",
+      "imagePath": null
+    },
+    {
+      "question": "La acidez generalmente aumenta ligeramente durante la maduración.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. La acidez permanece relativamente constante, pero la *percepción* de ella se suaviza.",
+      "imagePath": null
+    },
+    {
+      "question": "La pasteurización previene la Reacción de Maillard.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El calor realmente la acelera inicialmente, aunque la pasteurización previene el oscurecimiento enzimático.",
+      "imagePath": null
+    },
+    {
+      "question": "El Nama-zake debe almacenarse por debajo de 5°C.",
+      "isCorrect": true,
+      "explanation": "Correcto. Para prevenir Nama-hine y el crecimiento bacteriano.",
+      "imagePath": null
+    },
+    {
+      "question": "El Sake turbio (Nigori) tiene riesgo de refermentación en la botella.",
+      "isCorrect": true,
+      "explanation": "Correcto. Si las enzimas/levadura están activas y hay azúcar presente (riesgo de explosión de gas).",
+      "imagePath": null
+    }
+  ],
+  "part4": [
+    {
+      "question": "GI Yamagata fue la primera IG para Sake que cubría toda una prefectura.",
+      "isCorrect": true,
+      "explanation": "Correcto. Designada en 2016.",
+      "imagePath": null
+    },
+    {
+      "question": "GI Nada requiere el uso de agua 'Miyamizu'.",
+      "isCorrect": true,
+      "explanation": "Correcto. Esta fuente de agua dura es esencial para la definición de la IG.",
+      "imagePath": null
+    },
+    {
+      "question": "GI Hakusan requiere que el Sake sea producido y embotellado dentro de la región definida por la IG.",
+      "isCorrect": true,
+      "explanation": "Correcto. Todo el proceso debe ser local según las especificaciones de la IG.",
+      "imagePath": null
+    },
+    {
+      "question": "La definición de 'Ley Fiscal' de Seishu requiere que el alcohol sea inferior al 22%.",
+      "isCorrect": true,
+      "explanation": "Correcto. Por encima del 22%, se grava como Licor/Espirituoso.",
+      "imagePath": null
+    },
+    {
+      "question": "Según la Ley del Impuesto sobre Bebidas Alcohólicas, el Sake debe hacerse usando Arroz, Koji y Agua.",
+      "isCorrect": true,
+      "explanation": "Correcto. Estas son las materias primas obligatorias.",
+      "imagePath": null
+    },
+    {
+      "question": "En el Maridaje de Alimentos, la 'Sinergia Umami' ocurre entre Glutamato e Inosinato.",
+      "isCorrect": true,
+      "explanation": "Correcto. Sake (Glutamato) + Mariscos (Inosinato) = Umami Multiplicado.",
+      "imagePath": null
+    },
+    {
+      "question": "El Sake es alto en Ácido Succínico en comparación con el vino.",
+      "isCorrect": true,
+      "explanation": "Correcto. El ácido succínico le da al Sake su profundidad sabrosa similar al marisco.",
+      "imagePath": null
+    },
+    {
+      "question": "El 'Efecto de Lavado' refresca el paladar lavando la grasa y los aceites.",
+      "isCorrect": true,
+      "explanation": "Correcto. Esto prepara la boca para el siguiente bocado.",
+      "imagePath": null
+    },
+    {
+      "question": "La comida picante marida bien con Sake seco y alto en alcohol.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El alcohol amplifica el calor/picante. El Sake dulce o espumoso es una mejor combinación.",
+      "imagePath": null
+    },
+    {
+      "question": "El Sake generalmente tiene una acidez total más baja que el vino blanco.",
+      "isCorrect": true,
+      "explanation": "Correcto. El Sake es bajo en ácido, lo que lo hace sentir más suave.",
+      "imagePath": null
+    },
+    {
+      "question": "El ácido láctico en el Sake marida bien con productos lácteos.",
+      "isCorrect": true,
+      "explanation": "Correcto. Lo similar marida con lo similar (ej. Kimoto con salsa de queso).",
+      "imagePath": null
+    },
+    {
+      "question": "Una copa con borde estrecho (forma de tulipán) ayuda a concentrar el aroma.",
+      "isCorrect": true,
+      "explanation": "Correcto. La forma captura y enfoca los compuestos aromáticos.",
+      "imagePath": null
+    },
+    {
+      "question": "Las Copas de Cata ISO son estándar para los exámenes WSET Sake.",
+      "isCorrect": true,
+      "explanation": "Correcto. Proporcionan un estándar consistente para la evaluación.",
+      "imagePath": null
+    },
+    {
+      "question": "'Tobikiri-kan' se refiere al Sake calentado a 55°C o más.",
+      "isCorrect": true,
+      "explanation": "Correcto. Sake muy caliente.",
+      "imagePath": null
+    },
+    {
+      "question": "Calentar el Sake enmascara los sabores desagradables.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El calor a menudo amplifica los sabores desagradables y el ardor del alcohol.",
+      "imagePath": null
+    },
+    {
+      "question": "El queso azul se considera un maridaje difícil para el Sake.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es una combinación clásica para Koshu (Sake Envejecido) o Kijoshu dulce.",
+      "imagePath": null
+    },
+    {
+      "question": "El marisco es una mala combinación para el Sake debido al hierro.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El Sake tiene bajo contenido de hierro, lo que lo convierte en la combinación PERFECTA para mariscos.",
+      "imagePath": null
+    },
+    {
+      "question": "El 'Concurso Nacional de Nuevo Sake' (Zenkoku Shinshu Kanpyokai) se celebra en primavera.",
+      "isCorrect": true,
+      "explanation": "Correcto. Juzga el nuevo Sake del año.",
+      "imagePath": null
+    },
+    {
+      "question": "Los Gremios Toji (ej. Nanbu, Echigo) son sindicatos de trabajadores de bodegas.",
+      "isCorrect": true,
+      "explanation": "Correcto. Transmiten técnicas específicas (Ryuha).",
+      "imagePath": null
+    },
+    {
+      "question": "Nanbu Toji es de la prefectura de Iwate.",
+      "isCorrect": true,
+      "explanation": "Correcto. Uno de los gremios más grandes.",
+      "imagePath": null
+    },
+    {
+      "question": "Echigo Toji es de la prefectura de Niigata.",
+      "isCorrect": true,
+      "explanation": "Correcto. Conocido por el estilo 'Tanrei Karakuchi'.",
+      "imagePath": null
+    },
+    {
+      "question": "Tamba Toji es del área fronteriza de Kioto/Hyogo.",
+      "isCorrect": true,
+      "explanation": "Correcto. Históricamente sirvió a las bodegas de Nada.",
+      "imagePath": null
+    },
+    {
+      "question": "El 'Día del Sake' en Japón es el 1 de noviembre.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es el 1 de octubre (inicio tradicional de la temporada de elaboración).",
+      "imagePath": null
+    },
+    {
+      "question": "El Sugidama (Bola de Cedro) se cuelga para anunciar el inicio del prensado de nuevo Sake.",
+      "isCorrect": true,
+      "explanation": "Correcto. Cambia de verde a marrón, indicando maduración.",
+      "imagePath": null
+    },
+    {
+      "question": "El Enfoque Sistemático de Cata (SAT) de WSET Nivel 3 incluye 'Mousse' para sake espumoso.",
+      "isCorrect": true,
+      "explanation": "Correcto. Evaluando la calidad de las burbujas.",
+      "imagePath": null
+    },
+    {
+      "question": "En el SAT de WSET Nivel 3, la intensidad del aroma se evalúa en una escala de 5 puntos.",
+      "isCorrect": true,
+      "explanation": "Correcto. Ligero - Medio(-) - Medio - Medio(+) - Pronunciado.",
+      "imagePath": null
+    },
+    {
+      "question": "El Sake puede hacerse legalmente con otros granos como maíz o cebada.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Si se usan otros granos, no es 'Seishu'. Se convierte en 'Otro Licor Fermentado'.",
+      "imagePath": null
+    },
+    {
+      "question": "El Mirin es un tipo de Sake.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El Mirin es una categoría distinta (vino de arroz dulce para cocinar).",
+      "imagePath": null
+    },
+    {
+      "question": "El Amazake contiene 15% de alcohol.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El Amazake generalmente es no alcohólico (<1%) o muy bajo en alcohol.",
+      "imagePath": null
+    },
+    {
+      "question": "El Shochu es un tipo de bebida fermentada como el Sake.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El Shochu es DESTILADO.",
+      "imagePath": null
+    },
+    {
+      "question": "Las esporas de Koji son peligrosas de inhalar.",
+      "isCorrect": true,
+      "explanation": "Correcto. En grandes cantidades (Pulmón de granjero), aunque seguro en el Sake.",
+      "imagePath": null
+    },
+    {
+      "question": "Usar un decantador para Sake puede ayudar a abrir aromas 'reducidos'.",
+      "isCorrect": true,
+      "explanation": "Correcto. Los olores de reducción (azufre) pueden desaparecer con la aireación.",
+      "imagePath": null
+    },
+    {
+      "question": "Una copa 'Snifter' es adecuada para Sake Envejecido (Koshu).",
+      "isCorrect": true,
+      "explanation": "Correcto. La forma captura el bouquet complejo (similar al brandy).",
+      "imagePath": null
+    },
+    {
+      "question": "El Sake se calienta más rápido en una taza pequeña que en un vaso grande.",
+      "isCorrect": true,
+      "explanation": "Correcto. Masa térmica.",
+      "imagePath": null
+    },
+    {
+      "question": "Las reglas de etiquetado del Sake están definidas por la NTA (Agencia Nacional de Impuestos).",
+      "isCorrect": true,
+      "explanation": "Correcto.",
+      "imagePath": null
+    },
+    {
+      "question": "Hay más de 100 designaciones de IG para Sake en Japón.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Hay aproximadamente 15-20 IG específicas de Sake (a partir de 2024), aunque está creciendo.",
+      "imagePath": null
+    },
+    {
+      "question": "GI Harima es conocida por Yamadanishiki.",
+      "isCorrect": true,
+      "explanation": "Correcto. Harima (Hyogo) es el hogar de Yamadanishiki.",
+      "imagePath": null
+    },
+    {
+      "question": "La producción de Sake ha aumentado constantemente desde 1973.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Alcanzó su punto máximo en 1973 y ha estado disminuyendo en volumen (aunque el valor está aumentando).",
+      "imagePath": null
+    },
+    {
+      "question": "La exportación de Sake ha disminuido recientemente.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Las exportaciones han estado creciendo significativamente.",
+      "imagePath": null
+    },
+    {
+      "question": "Estados Unidos es uno de los mercados de exportación más grandes para el Sake.",
+      "isCorrect": true,
+      "explanation": "Correcto.",
+      "imagePath": null
+    },
+    {
+      "question": "China es un mercado de exportación importante para el Sake de alta gama.",
+      "isCorrect": true,
+      "explanation": "Correcto.",
+      "imagePath": null
+    },
+    {
+      "question": "Servir Sake 'Mizore' significa servirlo sobre hielo.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. 'Mizore' es granizado (sake congelado). 'On the rocks' es sobre hielo.",
+      "imagePath": null
+    },
+    {
+      "question": "Sake Samurai es un título otorgado por el gobierno japonés.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es otorgado por el Consejo Juvenil de la Asociación de Productores de Sake de Japón.",
+      "imagePath": null
+    },
+    {
+      "question": "La fermentación del Sake es exotérmica (libera calor).",
+      "isCorrect": true,
+      "explanation": "Correcto. El enfriamiento es esencial.",
+      "imagePath": null
+    },
+    {
+      "question": "El ácido málico sabe nítido y refrescante.",
+      "isCorrect": true,
+      "explanation": "Correcto. Se encuentra en manzanas.",
+      "imagePath": null
+    },
+    {
+      "question": "El ácido láctico sabe cálido y sabroso.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El ácido láctico sabe suave, cremoso o agrio (como el yogur). El succínico es sabroso.",
+      "imagePath": null
+    },
+    {
+      "question": "La medalla de oro del 'Kanpyokai' (Competición) se determina únicamente por análisis químico.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. La evaluación sensorial (cata) es el decisor final.",
+      "imagePath": null
+    },
+    {
+      "question": "Las botellas de Sake son típicamente marrones o verdes para bloquear la luz UV.",
+      "isCorrect": true,
+      "explanation": "Correcto. Las botellas transparentes son arriesgadas sin protección UV.",
+      "imagePath": null
+    },
+    {
+      "question": "Un 'Go' son 180ml.",
+      "isCorrect": true,
+      "explanation": "Correcto.",
+      "imagePath": null
+    },
+    {
+      "question": "Un 'Sho' son 1.8 Litros.",
+      "isCorrect": true,
+      "explanation": "Correcto. 10 Go = 1 Sho.",
+      "imagePath": null
+    },
+    {
+      "question": "Un 'To' son 18 Litros.",
+      "isCorrect": true,
+      "explanation": "Correcto. 10 Sho = 1 To.",
+      "imagePath": null
+    },
+    {
+      "question": "Un 'Koku' son 180 Litros.",
+      "isCorrect": true,
+      "explanation": "Correcto. La unidad tradicional para el volumen de producción de la bodega.",
+      "imagePath": null
+    },
+    {
+      "question": "El Sake Kasu se puede destilar para hacer Kasutori Shochu.",
+      "isCorrect": true,
+      "explanation": "Correcto. Una forma tradicional de usar los residuos.",
+      "imagePath": null
+    },
+    {
+      "question": "El Mirin se bebía a menudo como bebida en el período Edo.",
+      "isCorrect": true,
+      "explanation": "Correcto. Era una bebida de lujo dulce antes de convertirse en condimento.",
+      "imagePath": null
+    },
+    {
+      "question": "El Toso es un Sake medicinal con especias que se bebe en Año Nuevo.",
+      "isCorrect": true,
+      "explanation": "Correcto.",
+      "imagePath": null
+    }
+  ],
+
+  "part5": [
+    {
+      "question": "Un Valor del Medidor de Sake (SMV) positivo indica que el líquido es más ligero que el agua.",
+      "isCorrect": true,
+      "explanation": "Correcto. El alcohol es más ligero que el agua. A medida que el azúcar (pesado) se convierte en alcohol (ligero), el SMV se vuelve positivo (más seco).",
+      "imagePath": null
+    },
+    {
+      "question": "Si el SMV es -10, la gravedad específica es mayor que la del agua.",
+      "isCorrect": true,
+      "explanation": "Correcto. El alto contenido de azúcar residual hace que el líquido sea más pesado/denso.",
+      "imagePath": null
+    },
+    {
+      "question": "San-do (Acidez) mide la cantidad total de ácido en el Sake.",
+      "isCorrect": true,
+      "explanation": "Correcto. Se mide por valoración con Hidróxido de Sodio.",
+      "imagePath": null
+    },
+    {
+      "question": "El Valor de Aminoácidos (Aminosan-do) se mide usando valoración con formol.",
+      "isCorrect": true,
+      "explanation": "Correcto. Mide el volumen de aminoácidos, correlacionándose con el Umami y la riqueza.",
+      "imagePath": null
+    },
+    {
+      "question": "Un alto contenido de glucosa generalmente hace que el Sake sepa más seco.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. La glucosa es azúcar; mayor glucosa significa un sabor más dulce.",
+      "imagePath": null
+    },
+    {
+      "question": "La urea es un precursor del Carbamato de Etilo.",
+      "isCorrect": true,
+      "explanation": "Correcto. La urea reacciona con el etanol para formar el carcinógeno Carbamato de Etilo. Las bodegas trabajan para reducir la urea.",
+      "imagePath": null
+    },
+    {
+      "question": "La levadura deficiente en arginasa produce más urea.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. La levadura deficiente en arginasa NO puede producir urea, por lo que es más segura.",
+      "imagePath": null
+    },
+    {
+      "question": "La Deferriferrichrisina es un compuesto producido por la Levadura.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es producida por el moho Koji. Reacciona con el hierro para volver el Sake rojo/marrón.",
+      "imagePath": null
+    },
+    {
+      "question": "El Tirosol es un compuesto amargo derivado del aminoácido Tirosina.",
+      "isCorrect": true,
+      "explanation": "Correcto. Contribuye al amargor y la complejidad del Sake.",
+      "imagePath": null
+    },
+    {
+      "question": "El Sotolon huele a goma quemada.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El Sotolon huele a jarabe de arce, curry o azúcar caramelizado (aroma de envejecimiento).",
+      "imagePath": null
+    },
+    {
+      "question": "El Caproato de Etilo (Manzana) es altamente volátil y se evapora fácilmente.",
+      "isCorrect": true,
+      "explanation": "Correcto. Por eso las copas de Ginjo tienen bordes estrechos para atraparlo.",
+      "imagePath": null
+    },
+    {
+      "question": "El Acetato de Isoamilo (Plátano) se forma a partir del aminoácido Leucina.",
+      "isCorrect": true,
+      "explanation": "Correcto. Las condiciones bajas en nitrógeno fomentan su producción.",
+      "imagePath": null
+    },
+    {
+      "question": "El 4-Vinilguaiacol (4VG) es producido por la levadura al interactuar con el Ácido Ferúlico.",
+      "isCorrect": true,
+      "explanation": "Correcto. Tiene un aroma similar al clavo o ahumado.",
+      "imagePath": null
+    },
+    {
+      "question": "El agua dura se define como agua que contiene poco Calcio y Magnesio.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El agua dura es RICA en Calcio y Magnesio.",
+      "imagePath": null
+    },
+    {
+      "question": "1 grado de Dureza Alemana (dH) es aproximadamente igual a 17.8 ppm (mg/L).",
+      "isCorrect": true,
+      "explanation": "Correcto. Este factor de conversión (x 17.8) se usa para convertir grados alemanes a ppm estadounidenses (como CaCO3).",
+      "imagePath": null
+    },
+    {
+      "question": "El potasio es esencial para el crecimiento de la levadura pero perjudicial si es demasiado alto para Ginjo.",
+      "isCorrect": true,
+      "explanation": "Correcto. Demasiado potasio acelera demasiado la fermentación, reduciendo la producción de aroma Ginjo.",
+      "imagePath": null
+    },
+    {
+      "question": "La alfa-glucosidasa es una enzima que produce glucosa.",
+      "isCorrect": true,
+      "explanation": "Correcto. Junto con la Glucoamilasa.",
+      "imagePath": null
+    },
+    {
+      "question": "La Carboxipeptidasa Ácida es una enzima que descompone los péptidos en aminoácidos.",
+      "isCorrect": true,
+      "explanation": "Correcto. Es una proteasa clave en el Koji.",
+      "imagePath": null
+    },
+    {
+      "question": "Aiyama es una variedad de arroz derivada de Yamadanishiki y Omachi.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Aiyama es un cruce entre Aifune 117 y Yamao 67 (aunque comparte linaje con Yamadanishiki/Omachi más atrás).",
+      "imagePath": null
+    },
+    {
+      "question": "Watari-bune es la cepa padre de Yamadanishiki.",
+      "isCorrect": true,
+      "explanation": "Correcto. Yamadabo (Madre) x Wataribune (Padre) = Yamadanishiki.",
+      "imagePath": null
+    },
+    {
+      "question": "Kame-no-o fue descubierto en la prefectura de Yamagata.",
+      "isCorrect": true,
+      "explanation": "Correcto. Descubierto por Abe Kamejiro en 1893. Es una cepa antigua revivida por bodegas modernas.",
+      "imagePath": null
+    },
+    {
+      "question": "La cepa de levadura No. 14 también se conoce como 'Levadura de Kanazawa'.",
+      "isCorrect": true,
+      "explanation": "Correcto. Conocida por baja acidez y notas de manzana/pera.",
+      "imagePath": null
+    },
+    {
+      "question": "La cepa de levadura No. 10 también se conoce como 'Levadura Meiri'.",
+      "isCorrect": true,
+      "explanation": "Correcto. Descubierta en Ibaraki (Meiri Shurui). Baja acidez, alto aroma Ginjo.",
+      "imagePath": null
+    },
+    {
+      "question": "La levadura sin espuma (Awanashi-kobo) es un organismo OGM.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es una mutación natural donde las células no se pegan a las burbujas. NO está modificada genéticamente.",
+      "imagePath": null
+    },
+    {
+      "question": "Kyokai No. 601 es la versión sin espuma de la No. 6.",
+      "isCorrect": true,
+      "explanation": "Correcto. El sufijo '01' a menudo denota sin espuma (ej. 701, 901).",
+      "imagePath": null
+    },
+    {
+      "question": "Lavar el arroz reduce el contenido de Potasio.",
+      "isCorrect": true,
+      "explanation": "Correcto. El potasio es soluble en agua y se elimina.",
+      "imagePath": null
+    },
+    {
+      "question": "Remojar el arroz aumenta el contenido de Calcio.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Los minerales generalmente se filtran FUERA del arroz durante el remojo, no aumentan a menos que el agua sea extremadamente dura.",
+      "imagePath": null
+    },
+    {
+      "question": "Un 'Shubo' con alta concentración de Nitrito matará instantáneamente a toda la levadura.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El alto nitrito inhibe/suprime la actividad de la levadura, pero la fase apunta principalmente a microbios no deseados. La levadura sobrevive y toma el control más tarde.",
+      "imagePath": null
+    },
+    {
+      "question": "El TCA se puede transferir al Sake desde palets de envío de madera.",
+      "isCorrect": true,
+      "explanation": "Correcto. La contaminación atmosférica es posible.",
+      "imagePath": null
+    },
+    {
+      "question": "El carbón activado puede eliminar compuestos de aroma Ginjo.",
+      "isCorrect": true,
+      "explanation": "Correcto. El uso excesivo puede reducir los ésteres afrutados, incluyendo el caproato de etilo y el acetato de isoamilo.",
+      "imagePath": null
+    },
+    {
+      "question": "El umbral para percibir el olor a Hiochi es muy alto.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Los humanos son extremadamente sensibles al olor a Hiochi (umbral muy bajo).",
+      "imagePath": null
+    },
+    {
+      "question": "El tiempo de remojo (Shinseki) está determinado por la temperatura del agua, la humedad del arroz y el ratio de pulido.",
+      "isCorrect": true,
+      "explanation": "Correcto. La humedad del aire es un factor menos directo comparado con estos.",
+      "imagePath": null
+    },
+    {
+      "question": "En 'Oigatsuo', se añaden copos de bonito al Sake.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. 'Oigatsuo' es un término de cocina. En Sake, 'Oimizu' es añadir agua.",
+      "imagePath": null
+    },
+    {
+      "question": "Las mediciones del Valor del Medidor de Sake se toman a 15°C.",
+      "isCorrect": true,
+      "explanation": "Correcto. La temperatura afecta la densidad, por lo que 15°C es la calibración estándar.",
+      "imagePath": null
+    },
+    {
+      "question": "Si el Sake se mide a 20°C (sin corrección), el SMV parecerá más alto (más seco) de lo que realmente es.",
+      "isCorrect": true,
+      "explanation": "Correcto. El líquido se expande y se vuelve más ligero a temperaturas más altas.",
+      "imagePath": null
+    },
+    {
+      "question": "Los ácidos orgánicos en el Sake son principalmente ácido cítrico y acético.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Son principalmente ácidos Succínico, Málico y Láctico.",
+      "imagePath": null
+    },
+    {
+      "question": "El arroz pulido tiene mayor contenido de agua que el arroz integral.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. El calor de fricción seca el arroz. Debe reabsorber humedad (Karashi).",
+      "imagePath": null
+    },
+    {
+      "question": "Akita-sake-komachi es conocido por su alto contenido de proteínas.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es apreciado por su baja proteína y alta solubilidad.",
+      "imagePath": null
+    },
+    {
+      "question": "El aroma reductivo en el Sake a menudo se describe como 'Huevo Podrido' o 'Cebolla'.",
+      "isCorrect": true,
+      "explanation": "Correcto. Sulfuro de Hidrógeno (H2S) o Mercaptanos.",
+      "imagePath": null
+    },
+    {
+      "question": "Se utilizan herramientas de cobre en la elaboración de Sake para eliminar el azufre.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Aunque el cobre elimina el azufre en el vino, en el Sake se evita estrictamente porque promueve la oxidación y el oscurecimiento.",
+      "imagePath": null
+    },
+    {
+      "question": "Prensar Sake con una centrífuga se llama 'Enshin-bunri'.",
+      "isCorrect": true,
+      "explanation": "Correcto. Separa el líquido y las lías usando fuerza centrífuga, evitando la presión.",
+      "imagePath": null
+    },
+    {
+      "question": "El 'Kurabito' responsable de la elaboración de Koji se llama 'Koji-ya'.",
+      "isCorrect": true,
+      "explanation": "Correcto. El jefe del departamento de Koji.",
+      "imagePath": null
+    },
+    {
+      "question": "El 'Kurabito' responsable del pie de cuba se llama 'Moto-ya'.",
+      "isCorrect": true,
+      "explanation": "Correcto.",
+      "imagePath": null
+    },
+    {
+      "question": "El 'Kashira' es el segundo al mando después del Toji.",
+      "isCorrect": true,
+      "explanation": "Correcto. Gestionan el flujo diario de los trabajadores.",
+      "imagePath": null
+    },
+    {
+      "question": "Una 'Hendidura' (Punt) en una botella es una característica estándar para recolectar sedimento de Sake.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Las hendiduras son comunes en botellas de vino. Las botellas de Sake típicamente tienen fondos planos, aunque las botellas con forma de vino se usan para sake moderno.",
+      "imagePath": null
+    },
+    {
+      "question": "La oxidación de polifenoles vuelve el Sake verde.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Vuelve el Sake marrón/ámbar.",
+      "imagePath": null
+    },
+    {
+      "question": "La levadura de Sake es anaeróbica facultativa.",
+      "isCorrect": true,
+      "explanation": "Correcto. Puede sobrevivir con o sin oxígeno (cambiando el metabolismo).",
+      "imagePath": null
+    },
+    {
+      "question": "El ácido glutámico es el aminoácido más abundante en el Sake.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. La Arginina o Alanina suelen ser más altas, aunque el Glutamato es clave para el sabor.",
+      "imagePath": null
+    },
+    {
+      "question": "La dureza del agua en Japón es generalmente menor que en Europa.",
+      "isCorrect": true,
+      "explanation": "Correcto. El agua japonesa es mayormente blanda; el agua europea es a menudo dura.",
+      "imagePath": null
+    },
+    {
+      "question": "La fermentación con agua blanda también se conoce como 'estilo Akita'.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es 'estilo Hiroshima'. Akita es elaboración en clima frío.",
+      "imagePath": null
+    }
+  ],
+  "part6": [
+    {
+      "question": "El 'Kyubetsu-seido' (Sistema de Clasificación de Grado Especial/1ro/2do) fue abolido en 1992.",
+      "isCorrect": true,
+      "explanation": "Correcto. Fue reemplazado por el sistema actual (Junmai, Ginjo, etc.) basado en métodos de producción.",
+      "imagePath": null
+    },
+    {
+      "question": "En el periodo Edo, el Sake a menudo se elaboraba durante todo el año.",
+      "isCorrect": true,
+      "explanation": "Correcto. Hasta que el shogunato restringió la elaboración al invierno (Kan-zukuri) para ahorrar arroz.",
+      "imagePath": null
+    },
+    {
+      "question": "La máquina pulidora de arroz vertical fue inventada en el Periodo Meiji.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Fue inventada en el Periodo Showa (1933). Antes de eso, se usaban molinos de agua.",
+      "imagePath": null
+    },
+    {
+      "question": "El método Yamahai fue inventado en 1909.",
+      "isCorrect": true,
+      "explanation": "Correcto. Por el Instituto Nacional de Investigación de Elaboración de Cerveza.",
+      "imagePath": null
+    },
+    {
+      "question": "El Sokujo-moto fue inventado ANTES que el Yamahai.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Sokujo fue inventado alrededor de 1910, justo después de Yamahai (1909).",
+      "imagePath": null
+    },
+    {
+      "question": "La elaboración casera (Doburoku) fue prohibida en Japón en 1899.",
+      "isCorrect": true,
+      "explanation": "Correcto. Para asegurar los ingresos fiscales.",
+      "imagePath": null
+    },
+    {
+      "question": "Para ser legalmente 'Seishu', la bebida debe ser filtrada.",
+      "isCorrect": true,
+      "explanation": "Correcto. 'Kosu' (filtración/prensado) es un paso obligatorio en la definición fiscal. Doburoku no es Seishu.",
+      "imagePath": null
+    },
+    {
+      "question": "El Instituto Nacional de Investigación de Elaboración de Cerveza (NRIB) se estableció en 1904.",
+      "isCorrect": true,
+      "explanation": "Correcto. Originalmente bajo el Ministerio de Finanzas.",
+      "imagePath": null
+    },
+    {
+      "question": "El Sake envejecido en barril (Taruzake) era el método de envío estándar en el periodo Edo.",
+      "isCorrect": true,
+      "explanation": "Correcto. Las botellas de vidrio se convirtieron en estándar mucho más tarde (Meiji/Taisho).",
+      "imagePath": null
+    },
+    {
+      "question": "'San-san-kudo' es un ritual de beber Sake en funerales.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es un ritual de boda (intercambio de copas).",
+      "imagePath": null
+    },
+    {
+      "question": "El Toso es un Sake con especias que se bebe para ahuyentar a los espíritus malignos en Año Nuevo.",
+      "isCorrect": true,
+      "explanation": "Correcto. Contiene hierbas medicinales.",
+      "imagePath": null
+    },
+    {
+      "question": "Omiki es Sake ofrecido a los dioses en rituales sintoístas.",
+      "isCorrect": true,
+      "explanation": "Correcto.",
+      "imagePath": null
+    },
+    {
+      "question": "'Kagami-biraki' es el ritual de romper la tapa de un barril de Sake.",
+      "isCorrect": true,
+      "explanation": "Correcto. Se realiza en celebraciones.",
+      "imagePath": null
+    },
+    {
+      "question": "La organización 'Sake Samurai' tiene su sede en Londres.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Tiene su sede en Japón, aunque tienen eventos a nivel mundial (Londres es la sede del IWC).",
+      "imagePath": null
+    },
+    {
+      "question": "IWC significa International Wine Challenge.",
+      "isCorrect": true,
+      "explanation": "Correcto. Tiene una prestigiosa categoría de Sake.",
+      "imagePath": null
+    },
+    {
+      "question": "La bodega de Sake más grande de Japón está en Niigata.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Las bodegas más grandes (Hakutsuru, etc.) están en Hyogo (Nada).",
+      "imagePath": null
+    },
+    {
+      "question": "Kioto (Fushimi) es la segunda región productora de Sake más grande.",
+      "isCorrect": true,
+      "explanation": "Correcto. Después de Hyogo.",
+      "imagePath": null
+    },
+    {
+      "question": "Niigata tiene el mayor NÚMERO de bodegas de cualquier prefectura.",
+      "isCorrect": true,
+      "explanation": "Correcto. Aunque Hyogo produce más volumen.",
+      "imagePath": null
+    },
+    {
+      "question": "'Saka-bayashi' es otro nombre para Sugidama.",
+      "isCorrect": true,
+      "explanation": "Correcto.",
+      "imagePath": null
+    },
+    {
+      "question": "Históricamente, a las mujeres se les prohibía entrar a la bodega.",
+      "isCorrect": true,
+      "explanation": "Correcto. Este tabú 'Nyonin-kinsei' ha desaparecido en gran medida hoy en día.",
+      "imagePath": null
+    },
+    {
+      "question": "Miyamizu fue descubierto en el periodo Edo (1840).",
+      "isCorrect": true,
+      "explanation": "Correcto. Por Tazaemon Yamamura.",
+      "imagePath": null
+    },
+    {
+      "question": "La pasteurización (Hi-ire) se registró en Japón antes de que Louis Pasteur la descubriera.",
+      "isCorrect": true,
+      "explanation": "Correcto. Registrado en el 'Tamon-in Nikki' (década de 1560), 300 años antes de Pasteur.",
+      "imagePath": null
+    },
+    {
+      "question": "El 'Tamon-in Nikki' describe un método similar a la pasteurización.",
+      "isCorrect": true,
+      "explanation": "Correcto. Es el diario de un monje del periodo Muromachi.",
+      "imagePath": null
+    },
+    {
+      "question": "Kan-zukuri (Elaboración de Invierno) se convirtió en ley en el periodo Edo.",
+      "isCorrect": true,
+      "explanation": "Correcto. Para asegurar la calidad y la estabilidad del suministro de arroz.",
+      "imagePath": null
+    },
+    {
+      "question": "'Hashira-jochu' era una técnica del periodo Edo de añadir alcohol al Sake.",
+      "isCorrect": true,
+      "explanation": "Correcto. Para prevenir el deterioro y aligerar el sabor (ancestro de Aruten).",
+      "imagePath": null
+    },
+    {
+      "question": "El ácido salicílico se usó como conservante hasta que fue prohibido en 1969.",
+      "isCorrect": true,
+      "explanation": "Correcto. Fue reemplazado por una higiene estricta y pasteurización.",
+      "imagePath": null
+    },
+    {
+      "question": "Los tanques de madera (Kioke) son actualmente ilegales.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Son legales y están viendo un renacimiento, aunque el acero inoxidable es el estándar.",
+      "imagePath": null
+    },
+    {
+      "question": "El 'Sake Service Institute' (SSI) certifica a los Kikisake-shi.",
+      "isCorrect": true,
+      "explanation": "Correcto.",
+      "imagePath": null
+    },
+    {
+      "question": "J.S.A. significa Japan Sake Association.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Japan Sommelier Association.",
+      "imagePath": null
+    },
+    {
+      "question": "El 'Decreto de elaboración de Sake para uso doméstico' (Zona Especial Doburoku) permite a los restaurantes elaborar sake.",
+      "isCorrect": true,
+      "explanation": "Correcto. En zonas designadas 'Tokku', se permite la elaboración a pequeña escala bajo reglas estrictas.",
+      "imagePath": null
+    },
+    {
+      "question": "El valor de exportación del Sake superó los 40 mil millones de yenes en 2021.",
+      "isCorrect": true,
+      "explanation": "Correcto. Ha estado creciendo rápidamente (A partir de estadísticas de 2021/2022).",
+      "imagePath": null
+    },
+    {
+      "question": "Estados Unidos importa la mayor cantidad de Sake por VOLUMEN.",
+      "isCorrect": true,
+      "explanation": "Correcto (A partir de años recientes).",
+      "imagePath": null
+    },
+    {
+      "question": "Hong Kong o China a menudo importan la mayor cantidad de Sake por VALOR.",
+      "isCorrect": true,
+      "explanation": "Correcto. Compran Sake premium de alta gama (A partir de años recientes).",
+      "imagePath": null
+    },
+    {
+      "question": "'Izakaya' se originó en tiendas de sake que permitían beber en el local.",
+      "isCorrect": true,
+      "explanation": "Correcto. 'I-zakaya' significa 'Tienda-de-Sake-para-Quedarse'.",
+      "imagePath": null
+    },
+    {
+      "question": "'Kaku-uchi' se refiere a beber en una tienda de licores.",
+      "isCorrect": true,
+      "explanation": "Correcto. Un estilo casual de pie.",
+      "imagePath": null
+    },
+    {
+      "question": "Las copas Choko suelen contener 180ml.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Los Choko son pequeños (30-60ml). Un 'Go' son 180ml.",
+      "imagePath": null
+    },
+    {
+      "question": "'O-shaku' es la costumbre de servir bebidas a los demás.",
+      "isCorrect": true,
+      "explanation": "Correcto.",
+      "imagePath": null
+    },
+    {
+      "question": "La elaboración de Sake fue realizada originalmente por doncellas de santuario.",
+      "isCorrect": true,
+      "explanation": "Correcto. 'Kuchikamizake' (Sake masticado) es un origen antiguo.",
+      "imagePath": null
+    },
+    {
+      "question": "La levadura fue identificada científicamente en el periodo Edo.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Fue identificada en el periodo Meiji con la ciencia occidental.",
+      "imagePath": null
+    },
+    {
+      "question": "Seishu se define como alcohol que contiene menos del 1% de extracto.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Eso define otros espirituosos. Seishu tiene requisitos específicos de extracto, generalmente más altos.",
+      "imagePath": null
+    },
+    {
+      "question": "En 2020, la elaboración tradicional de Sake se añadió al Patrimonio Cultural Inmaterial de la UNESCO.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. 'Conocimientos y habilidades tradicionales de la elaboración de sake' se inscribieron en Diciembre de 2024.",
+      "imagePath": null
+    },
+    {
+      "question": "Las Indicaciones Geográficas (IG) para licores son gestionadas por el Ministerio de Agricultura.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Son gestionadas por la Agencia Nacional de Impuestos (NTA).",
+      "imagePath": null
+    },
+    {
+      "question": "Añadir azúcares al Futsushu es ilegal.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es legal para Futsushu (Sake Estándar) añadir azúcares/ácido.",
+      "imagePath": null
+    },
+    {
+      "question": "El Sake Junmai debe tener un ratio de pulido de arroz del 70% o menos.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. La regla del 70% para Junmai fue abolida. Solo necesita usar solo arroz/koji y mostrar el ratio.",
+      "imagePath": null
+    },
+    {
+      "question": "El Sake se elabora usando una 'Fermentación Paralela Única'.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es 'Fermentación Múltiple Paralela'.",
+      "imagePath": null
+    },
+    {
+      "question": "Las cepas de levadura de la era 'Heisei' son generalmente conocidas por su baja acidez.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Las tendencias recientes (Reiwa/finales de Heisei) a menudo se centran en mayor acidez y complejidad.",
+      "imagePath": null
+    },
+    {
+      "question": "El carácter 'Sake' (Kanji) está hecho de 'Agua' y 'Pájaro'.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Es 'Agua' (Sanzui) y 'Jarra de vino/酉' (Tori/Hiyomi). No literalmente 'pájaro'.",
+      "imagePath": null
+    },
+    {
+      "question": "La producción de Sake se encuentra en las 47 prefecturas de Japón.",
+      "isCorrect": true,
+      "explanation": "Correcto. Incluso Okinawa tiene bodegas de Sake (aunque es famosa por el Awamori).",
+      "imagePath": null
+    },
+    {
+      "question": "El mayor número de Toji proviene del gremio de Hiroshima.",
+      "isCorrect": false,
+      "explanation": "Incorrecto. Nanbu (Iwate) es generalmente el gremio más grande.",
+      "imagePath": null
+    },
+    {
+      "question": "'Nomihodai' significa 'Todo lo que puedas beber'.",
+      "isCorrect": true,
+      "explanation": "Correcto. Un sistema común en Izakaya.",
+      "imagePath": null
+    }
+  ]
+}
