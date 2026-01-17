@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Sake Exam L1</string>
+	<string>Sake Exam L3:Pro Certification</string>
 	<key>LSHasLocalizedDisplayName</key>
 	<true/>
 	<key>CFBundleExecutable</key>
@@ -15,7 +15,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>sensui_swipe</string>
+	<string>sake_exam_l3</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -48,7 +48,7 @@
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
 	<key>GADApplicationIdentifier</key>
-	<string>ca-app-pub-3331079517737737~7731418187</string>
+	<string>ca-app-pub-3331079517737737~8493087089</string>
 	<key>NSUserTrackingUsageDescription</key>
 	<string>To deliver personalized ads, please select "Allow" on the next screen.</string>
 </dict>

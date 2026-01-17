@@ -62,13 +62,14 @@ dev_dependencies:
 flutter_launcher_icons:
   android: "launcher_icon"
   ios: true
-  image_path: "assets/icon/sake_icon_l3.png"
+  image_path: "assets/icon/sake_icon_l3_luxury_jewel.png"
+  adaptive_icon_background: "#000000" # Jet black to match the icon background
   min_sdk_android: 21 # android min sdk min:16, default 21
   web:
     generate: true
-    image_path: "assets/icon/sake_icon_l3.png"
-    background_color: "#FFD700"
-    theme_color: "#FFD700"
+    image_path: "assets/icon/sake_icon_l3_luxury_jewel.png"
+    background_color: "#000000"
+    theme_color: "#000000"
   windows:
     generate: true
     image_path: "assets/icon/sake_icon_l3.png"

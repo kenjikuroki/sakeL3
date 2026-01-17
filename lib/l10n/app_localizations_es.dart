@@ -9,23 +9,29 @@ class AppLocalizationsEs extends AppLocalizations {
   AppLocalizationsEs([String locale = 'es']) : super(locale);
 
   @override
-  String get appTitle => 'Examen Sake N1';
+  String get appTitle => 'Examen Sake N3';
 
   @override
-  String get homeTitle => 'Examen Sake N1: Estudio y Quiz';
+  String get homeTitle => 'Examen Sake N3: Certificación Pro';
 
   @override
   String get homeSubtitle =>
-      '¡Domina el conocimiento del Sake en tu tiempo libre!';
+      'Domina el arte del sake. Certificación Profesional.';
 
   @override
-  String get part1Title => 'Ingredientes y Conceptos';
+  String get part1Title => 'Ingredientes y Materias Primas';
 
   @override
-  String get part2Title => 'Categorías y Grados';
+  String get part2Title => 'Fermentación y Microbiología';
 
   @override
-  String get part3Title => 'Servicio y Almacenamiento';
+  String get part3Title => 'Proceso de Producción y Maduración';
+
+  @override
+  String get part4Title => 'Regulaciones, Servicio y Maridaje';
+
+  @override
+  String get part5Title => 'Ciencia Avanzada e Historia';
 
   @override
   String get reviewWeakness => 'Repasar Debilidades';
@@ -55,10 +61,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get perfectMessage => '¡PERFECTO! 🎉';
 
   @override
-  String get passMessage => '¡Gran trabajo! ¡Aprobaste!';
+  String get passMessage => '¡Buen trabajo! ¡Aprobado!';
 
   @override
-  String get failMessage => '¡Casi! Repasemos.';
+  String get failMessage => 'Casi. Repasemos un poco más.';
 
   @override
   String get imageQuestion => 'Pregunta con Imagen';
@@ -73,7 +79,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get scoreLabel => 'Puntuación';
 
   @override
-  String get settingsTitle => 'Ajustes';
+  String get settingsTitle => 'Configuración';
 
   @override
   String get restorePurchases => 'Restaurar Compras';
@@ -82,7 +88,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get privacyPolicy => 'Política de Privacidad';
 
   @override
-  String get contactUs => 'Contáctenos';
+  String get contactUs => 'Contáctanos';
 
   @override
   String get appVersion => 'Versión';
@@ -91,7 +97,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get premiumUnlock => 'Desbloquear Premium';
 
   @override
-  String get premiumDesc => 'Desbloquear todo y quitar anuncios';
+  String get premiumDesc => 'Desbloquea todas las partes y elimina anuncios';
 
   @override
   String get purchaseSuccess => '¡Compra exitosa!';
@@ -100,7 +106,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get restoreSuccess => '¡Compras restauradas!';
 
   @override
-  String get restoreFail => 'Nada para restaurar.';
+  String get restoreFail => 'Nada que restaurar.';
 
   @override
   String get locked => 'Bloqueado';

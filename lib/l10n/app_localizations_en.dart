@@ -9,22 +9,29 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'Sake Exam L1';
+  String get appTitle => 'Sake Exam L3:Pro Certification';
 
   @override
-  String get homeTitle => 'Sake Exam L1: Study & Quiz';
+  String get homeTitle => 'Sake Exam L3:Pro Certification';
 
   @override
-  String get homeSubtitle => 'Master Sake knowledge in your spare time!';
+  String get homeSubtitle =>
+      'Master the art of Sake. Professional Certification.';
 
   @override
-  String get part1Title => 'Ingredients & Basics';
+  String get part1Title => 'Ingredients & Raw Materials';
 
   @override
-  String get part2Title => 'Categories & Grades';
+  String get part2Title => 'Fermentation & Microbiology';
 
   @override
-  String get part3Title => 'Service & Storage';
+  String get part3Title => 'Production Process & Maturation';
+
+  @override
+  String get part4Title => 'Regulations, Service & Pairing';
+
+  @override
+  String get part5Title => 'Advanced Science & History';
 
   @override
   String get reviewWeakness => 'Review Weakness';

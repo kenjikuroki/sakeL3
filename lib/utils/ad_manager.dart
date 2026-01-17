@@ -19,7 +19,7 @@ class AdManager {
 
   final Map<String, PreloadedAd> _ads = {};
 
-  final String _adUnitId = 'ca-app-pub-3331079517737737/7292434480';
+  final String _adUnitId = 'ca-app-pub-3331079517737737/6719990352';
   
   // Test ID for debug (optional use)
   // final String _testAdUnitId = 'ca-app-pub-3940256099942544/6300978111';
@@ -74,7 +74,7 @@ class AdManager {
   InterstitialAd? _interstitialAd;
   
   // Real ID from user screenshot
-  final String _interstitialAdUnitId = 'ca-app-pub-3331079517737737/5979352813';
+  final String _interstitialAdUnitId = 'ca-app-pub-3331079517737737/5406908681';
 
   void preloadInterstitial() {
     // If already loaded or loading, skip? 

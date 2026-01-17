@@ -101,38 +101,50 @@ abstract class AppLocalizations {
   /// The title of the application
   ///
   /// In en, this message translates to:
-  /// **'Sake Exam L1'**
+  /// **'Sake Exam L3:Pro Certification'**
   String get appTitle;
 
   /// Title shown on the home screen
   ///
   /// In en, this message translates to:
-  /// **'Sake Exam L1: Study & Quiz'**
+  /// **'Sake Exam L3:Pro Certification'**
   String get homeTitle;
 
   /// Subtitle shown on the home screen
   ///
   /// In en, this message translates to:
-  /// **'Master Sake knowledge in your spare time!'**
+  /// **'Master the art of Sake. Professional Certification.'**
   String get homeSubtitle;
 
   /// Title for Part 1
   ///
   /// In en, this message translates to:
-  /// **'Ingredients & Basics'**
+  /// **'Ingredients & Raw Materials'**
   String get part1Title;
 
   /// Title for Part 2
   ///
   /// In en, this message translates to:
-  /// **'Categories & Grades'**
+  /// **'Fermentation & Microbiology'**
   String get part2Title;
 
   /// Title for Part 3
   ///
   /// In en, this message translates to:
-  /// **'Service & Storage'**
+  /// **'Production Process & Maturation'**
   String get part3Title;
+
+  /// Title for Part 4
+  ///
+  /// In en, this message translates to:
+  /// **'Regulations, Service & Pairing'**
+  String get part4Title;
+
+  /// Title for Part 5
+  ///
+  /// In en, this message translates to:
+  /// **'Advanced Science & History'**
+  String get part5Title;
 
   /// Button text to review incorrect answers
   ///

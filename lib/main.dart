@@ -5,6 +5,7 @@ import 'package:app_tracking_transparency/app_tracking_transparency.dart';
 
 import 'package:appinio_swiper/appinio_swiper.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:google_fonts/google_fonts.dart';
 import 'dart:convert';
 import 'widgets/ad_banner.dart';
 import 'utils/ad_manager.dart';
@@ -168,6 +169,7 @@ class QuizData {
   static List<Quiz> get part2 => _data['part2'] ?? [];
   static List<Quiz> get part3 => _data['part3'] ?? [];
   static List<Quiz> get part4 => _data['part4'] ?? [];
+  static List<Quiz> get part5 => _data['part5'] ?? [];
 
 
   static List<Quiz> getQuizzesFromTexts(List<String> texts) {
@@ -176,6 +178,7 @@ class QuizData {
       ...part2,
       ...part3,
       ...part4,
+      ...part5,
 
     ];
     return allQuizzes.where((q) => texts.contains(q.question)).toList();
@@ -201,12 +204,13 @@ class MyApp extends StatelessWidget {
       ],
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.blueAccent),
+        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFFC5A059)), // Chic Antique Gold
         useMaterial3: true,
-        scaffoldBackgroundColor: Colors.lightBlue[50],
+        scaffoldBackgroundColor: const Color(0xFFEFE2C2), // Chic, muted gold/yellow
+        textTheme: GoogleFonts.loraTextTheme(), // Educational, premium Serif font
         appBarTheme: const AppBarTheme(
-          backgroundColor: Colors.blueAccent,
-          foregroundColor: Colors.white,
+          backgroundColor: Color(0xFFC5A059), // Chic Antique Gold
+          foregroundColor: Colors.white, // White text for better contrast on dark gold
           elevation: 0,
         ),
       ),
@@ -358,6 +362,7 @@ class _HomePageState extends State<HomePage> {
       case 'part2': quizzes = QuizData.part2; highScoreKey = 'highscore_part2'; break;
       case 'part3': quizzes = QuizData.part3; highScoreKey = 'highscore_part3'; break;
       case 'part4': quizzes = QuizData.part4; highScoreKey = 'highscore_part4'; break;
+      case 'part5': quizzes = QuizData.part5; highScoreKey = 'highscore_part5'; break;
 
       default: quizzes = []; highScoreKey = '';
     }
@@ -456,7 +461,36 @@ class _HomePageState extends State<HomePage> {
                   ),
                   const SizedBox(height: 16),
                   
-                  // Part 4 - REMOVED
+                  // Part 4
+                  _MenuButton(
+                    title: AppLocalizations.of(context)!.part4Title,
+                    icon: Icons.gavel,
+                    iconColor: Colors.purple,
+                    onTap: () {
+                      if (_isPremium) {
+                         _startQuizByCategory(context, 'part4');
+                      } else {
+                        _showPremiumLock(context);
+                      }
+                    },
+                    isLocked: !_isPremium,
+                  ),
+                  const SizedBox(height: 16),
+
+                  // Part 5
+                  _MenuButton(
+                    title: AppLocalizations.of(context)!.part5Title,
+                    icon: Icons.science, 
+                    iconColor: Colors.teal,
+                    onTap: () {
+                      if (_isPremium) {
+                         _startQuizByCategory(context, 'part5');
+                      } else {
+                        _showPremiumLock(context);
+                      }
+                    },
+                    isLocked: !_isPremium,
+                  ),
 
                   const SizedBox(height: 40),
 
@@ -628,7 +662,7 @@ class _QuizPageState extends State<QuizPage> {
   final List<Quiz> _incorrectQuizzes = [];
   final List<Quiz> _correctQuizzesInReview = [];
   final List<Map<String, dynamic>> _answerHistory = [];
-  Color _backgroundColor = Colors.lightBlue[50]!;
+  Color _backgroundColor = const Color(0xFFEFE2C2); // Chic, muted gold/yellow
 
   void _handleSwipeEnd(int previousIndex, int targetIndex, SwiperActivity activity) {
     if (activity is Swipe) {
@@ -660,7 +694,7 @@ class _QuizPageState extends State<QuizPage> {
       Future.delayed(const Duration(milliseconds: 200), () {
         if (mounted) {
           setState(() {
-            _backgroundColor = Colors.lightBlue[50]!;
+            _backgroundColor = const Color(0xFFEFE2C2);
           });
         }
       });
