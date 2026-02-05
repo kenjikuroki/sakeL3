@@ -1,96 +1,78 @@
-import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
-import 'package:in_app_purchase_android/in_app_purchase_android.dart';
 import '../main.dart'; // import PrefsHelper
 
 class PurchaseManager {
   static final PurchaseManager instance = PurchaseManager._internal();
   PurchaseManager._internal();
 
-  final InAppPurchase _iap = InAppPurchase.instance;
-  late StreamSubscription<List<PurchaseDetails>> _subscription;
-  
-  // Product ID for premium unlock
-  static const String productIdPremium = 'sake_exam_l3_premium_unlock'; 
-  // TODO: Replace with actual product ID dynamically if needed or keep static
-
   final ValueNotifier<bool> isPremiumNotifier = ValueNotifier(false);
+  final InAppPurchase _iap = InAppPurchase.instance;
+  static const String _productId = 'sake_exam_l3_premium_unlock';
 
   Future<void> initialize() async {
-    // Check local pref first
+    // 1. Initial local status
     isPremiumNotifier.value = await PrefsHelper.isPremium();
 
-    final Stream<List<PurchaseDetails>> purchaseUpdated = _iap.purchaseStream;
-    _subscription = purchaseUpdated.listen((purchaseDetailsList) {
-      _listenToPurchaseUpdated(purchaseDetailsList);
+    // 2. Listen to purchase updates
+    _iap.purchaseStream.listen((List<PurchaseDetails> purchaseDetailsList) {
+      _handlePurchaseUpdates(purchaseDetailsList);
     }, onDone: () {
-      _subscription.cancel();
+      debugPrint('IAP: stream done');
     }, onError: (error) {
-      debugPrint("IAP Error: $error");
+           debugPrint('IAP: error $error');
     });
+
+    // 3. (Optional) Could trigger a refresh here but better wait for stream
   }
 
-  void dispose() {
-    _subscription.cancel();
-  }
-
-  Future<List<ProductDetails>> getProducts() async {
-    try {
-      final bool available = await _iap.isAvailable();
-      if (!available) {
-        return [];
-      }
-      const Set<String> _kIds = <String>{productIdPremium};
-      final ProductDetailsResponse response = await _iap.queryProductDetails(_kIds);
-      if (response.notFoundIDs.isNotEmpty) {
-        debugPrint("Products not found: ${response.notFoundIDs}");
-      }
-      return response.productDetails;
-    } catch (e) {
-      debugPrint("Error fetching products: $e");
-      return [];
-    }
-  }
-
-  Future<void> debugUnlock() async {
-    await PrefsHelper.setPremium(true);
-    isPremiumNotifier.value = true;
-  }
-
-  Future<void> buyPremium(ProductDetails productDetails) async {
-    final PurchaseParam purchaseParam = PurchaseParam(productDetails: productDetails);
-    await _iap.buyNonConsumable(purchaseParam: purchaseParam);
-  }
-
-  Future<void> restorePurchases() async {
-    await _iap.restorePurchases();
-  }
-
-  Future<void> _listenToPurchaseUpdated(List<PurchaseDetails> purchaseDetailsList) async {
-    for (final PurchaseDetails purchaseDetails in purchaseDetailsList) {
-      if (purchaseDetails.status == PurchaseStatus.pending) {
-        // Pending
-      } else {
-        if (purchaseDetails.status == PurchaseStatus.error) {
-          debugPrint("Purchase Error: ${purchaseDetails.error}");
-        } else if (purchaseDetails.status == PurchaseStatus.purchased ||
-                   purchaseDetails.status == PurchaseStatus.restored) {
-          
-          if (purchaseDetails.productID == productIdPremium) {
-            await _deliverProduct(purchaseDetails);
-          }
-        }
+  Future<void> _handlePurchaseUpdates(List<PurchaseDetails> purchaseDetailsList) async {
+    for (var purchaseDetails in purchaseDetailsList) {
+      if (purchaseDetails.status == PurchaseStatus.purchased || 
+          purchaseDetails.status == PurchaseStatus.restored) {
+        
+        // Verify purchase if needed, but for simple app we trust the status
+        await PrefsHelper.setPremium(true);
+        isPremiumNotifier.value = true;
         
         if (purchaseDetails.pendingCompletePurchase) {
           await _iap.completePurchase(purchaseDetails);
         }
+      } else if (purchaseDetails.status == PurchaseStatus.error) {
+          debugPrint('IAP: error ${purchaseDetails.error}');
       }
     }
   }
 
-  Future<void> _deliverProduct(PurchaseDetails purchaseDetails) async {
-    await PrefsHelper.setPremium(true);
-    isPremiumNotifier.value = true;
+  void dispose() {
+    // Nothing to dispose
+  }
+
+  Future<void> buyPremium(dynamic product) async {
+    final PurchaseParam purchaseParam = PurchaseParam(
+      productDetails: product is ProductDetails ? product : (await _getProductDetails()),
+    );
+    
+    try {
+      await _iap.buyNonConsumable(purchaseParam: purchaseParam);
+    } catch (e) {
+      debugPrint('IAP: buy error $e');
+    }
+  }
+
+  Future<ProductDetails> _getProductDetails() async {
+     final response = await _iap.queryProductDetails({_productId});
+     if (response.notFoundIDs.contains(_productId)) {
+        throw Exception('Product ID not found: $_productId');
+     }
+     return response.productDetails.first;
+  }
+  
+  Future<void> restorePurchases() async {
+    try {
+      await _iap.restorePurchases();
+    } catch (e) {
+       debugPrint('IAP: restore error $e');
+    }
   }
 }

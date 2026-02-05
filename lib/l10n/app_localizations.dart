@@ -266,16 +266,16 @@ abstract class AppLocalizations {
   /// **'Version'**
   String get appVersion;
 
-  /// Title for premium unlock
+  /// No description provided for @premiumUnlock.
   ///
   /// In en, this message translates to:
-  /// **'Unlock Premium'**
+  /// **'Remove Ads'**
   String get premiumUnlock;
 
-  /// Description for premium unlock
+  /// No description provided for @premiumDesc.
   ///
   /// In en, this message translates to:
-  /// **'Unlock all parts & remove ads'**
+  /// **'Remove all advertisements from the app'**
   String get premiumDesc;
 
   /// Message for successful purchase
@@ -307,6 +307,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Buy'**
   String get buy;
+
+  /// No description provided for @otherApps.
+  ///
+  /// In en, this message translates to:
+  /// **'Other Apps'**
+  String get otherApps;
+
+  /// No description provided for @sisterAppPromoTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Recommended'**
+  String get sisterAppPromoTitle;
+
+  /// No description provided for @sisterAppPromoDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Master Sake Level 1 with our dedicated study and quiz app!'**
+  String get sisterAppPromoDesc;
+
+  /// No description provided for @gotoStore.
+  ///
+  /// In en, this message translates to:
+  /// **'Go to Store'**
+  String get gotoStore;
+
+  /// No description provided for @cancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get cancel;
 }
 
 class _AppLocalizationsDelegate

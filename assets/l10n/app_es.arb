@@ -28,11 +28,16 @@
   "privacyPolicy": "Política de Privacidad",
   "contactUs": "Contáctanos",
   "appVersion": "Versión",
-  "premiumUnlock": "Desbloquear Premium",
-  "premiumDesc": "Desbloquea todas las partes y elimina anuncios",
+  "premiumUnlock": "Eliminar anuncios",
+  "premiumDesc": "Elimina toda la publicidad de la aplicación",
   "purchaseSuccess": "¡Compra exitosa!",
   "restoreSuccess": "¡Compras restauradas!",
   "restoreFail": "Nada que restaurar.",
   "locked": "Bloqueado",
-  "buy": "Comprar"
+  "buy": "Comprar",
+  "otherApps": "Otras aplicaciones",
+  "sisterAppPromoTitle": "Recomendado",
+  "sisterAppPromoDesc": "¡Domina el nivel 1 de Sake con nuestra aplicación dedicada de estudio y cuestionarios!",
+  "gotoStore": "Ir a la tienda",
+  "cancel": "Cancelar"
 }

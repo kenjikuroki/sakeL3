@@ -94,10 +94,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get appVersion => 'Version';
 
   @override
-  String get premiumUnlock => 'Unlock Premium';
+  String get premiumUnlock => 'Remove Ads';
 
   @override
-  String get premiumDesc => 'Unlock all parts & remove ads';
+  String get premiumDesc => 'Remove all advertisements from the app';
 
   @override
   String get purchaseSuccess => 'Purchase successful!';
@@ -113,4 +113,20 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get buy => 'Buy';
+
+  @override
+  String get otherApps => 'Other Apps';
+
+  @override
+  String get sisterAppPromoTitle => 'Recommended';
+
+  @override
+  String get sisterAppPromoDesc =>
+      'Master Sake Level 1 with our dedicated study and quiz app!';
+
+  @override
+  String get gotoStore => 'Go to Store';
+
+  @override
+  String get cancel => 'Cancel';
 }

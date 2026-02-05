@@ -112,14 +112,8 @@
   "@appVersion": {
     "description": "Label for app version"
   },
-  "premiumUnlock": "Unlock Premium",
-  "@premiumUnlock": {
-    "description": "Title for premium unlock"
-  },
-  "premiumDesc": "Unlock all parts & remove ads",
-  "@premiumDesc": {
-    "description": "Description for premium unlock"
-  },
+  "premiumUnlock": "Remove Ads",
+  "premiumDesc": "Remove all advertisements from the app",
   "purchaseSuccess": "Purchase successful!",
   "@purchaseSuccess": {
     "description": "Message for successful purchase"
@@ -139,5 +133,10 @@
   "buy": "Buy",
   "@buy": {
     "description": "Label for buy button"
-  }
+  },
+  "otherApps": "Other Apps",
+  "sisterAppPromoTitle": "Recommended",
+  "sisterAppPromoDesc": "Master Sake Level 1 with our dedicated study and quiz app!",
+  "gotoStore": "Go to Store",
+  "cancel": "Cancel"
 }

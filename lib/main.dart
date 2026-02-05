@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:app_tracking_transparency/app_tracking_transparency.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import 'package:appinio_swiper/appinio_swiper.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -12,6 +13,7 @@ import 'utils/ad_manager.dart';
 
 
 import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:auto_size_text/auto_size_text.dart';
 import 'l10n/app_localizations.dart';
 import 'pages/settings_page.dart';
 import 'utils/purchase_manager.dart';
@@ -233,7 +235,6 @@ class HomePage extends StatefulWidget {
 class _HomePageState extends State<HomePage> {
   int _weaknessCount = 0;
   bool _isLoading = true;
-  bool _isPremium = false;
 
   @override
   void initState() {
@@ -252,17 +253,10 @@ class _HomePageState extends State<HomePage> {
     // 3. Initialize Ads
     await MobileAds.instance.initialize();
     
-
-    if (!await PrefsHelper.isPremium()) {
-      AdManager.instance.preloadAd('home');
-    }
-
     // 5. Init Purchase Manager
     await PurchaseManager.instance.initialize();
-    PurchaseManager.instance.isPremiumNotifier.addListener(_onPremiumChanged);
-    _onPremiumChanged(); // initial check
 
-    if (context.mounted) {
+    if (mounted) {
       await QuizData.load(context);
     }
     await _loadUserData();
@@ -273,18 +267,8 @@ class _HomePageState extends State<HomePage> {
     }
   }
 
-  void _onPremiumChanged() {
-    final val = PurchaseManager.instance.isPremiumNotifier.value;
-    if (mounted) {
-      setState(() {
-        _isPremium = val;
-      });
-    }
-  }
-
   @override
   void dispose() {
-    PurchaseManager.instance.isPremiumNotifier.removeListener(_onPremiumChanged);
     super.dispose();
   }
 
@@ -301,16 +285,16 @@ class _HomePageState extends State<HomePage> {
   void _startQuiz(BuildContext context, List<Quiz> quizList, String categoryKey, {bool isRandom10 = true}) async {
     List<Quiz> questionsToUse = List<Quiz>.from(quizList);
     
+    questionsToUse.shuffle();
     if (isRandom10) {
-      questionsToUse.shuffle();
       if (questionsToUse.length > 10) {
         questionsToUse = questionsToUse.take(10).toList();
       }
-    } else {
-      questionsToUse.shuffle();
     }
     
-    if (!_isPremium) {
+    final bool isPremium = PurchaseManager.instance.isPremiumNotifier.value;
+    if (!isPremium) {
+      AdManager.instance.preloadAd('quiz');
       AdManager.instance.preloadAd('result');
       AdManager.instance.preloadInterstitial();
     }
@@ -336,7 +320,9 @@ class _HomePageState extends State<HomePage> {
 
     final weakQuizzes = QuizData.getQuizzesFromTexts(weakTexts);
     
-    if (!_isPremium) {
+    final bool isPremium = PurchaseManager.instance.isPremiumNotifier.value;
+    if (!isPremium) {
+      AdManager.instance.preloadAd('quiz');
       AdManager.instance.preloadAd('result');
       AdManager.instance.preloadInterstitial();
     }
@@ -433,15 +419,7 @@ class _HomePageState extends State<HomePage> {
                     title: AppLocalizations.of(context)!.part2Title,
                     icon: Icons.workspace_premium, // Changed from local_bar (martini)
                     iconColor: Colors.orange,
-                    onTap: () {
-                      if (_isPremium) {
-                        _startQuizByCategory(context, 'part2');
-                      } else {
-                        // Show lock or prompt
-                        _showPremiumLock(context);
-                      }
-                    },
-                    isLocked: !_isPremium,
+                    onTap: () => _startQuizByCategory(context, 'part2'),
                   ),
                   const SizedBox(height: 16),
 
@@ -450,14 +428,7 @@ class _HomePageState extends State<HomePage> {
                     title: AppLocalizations.of(context)!.part3Title,
                     icon: Icons.room_service, // Changed from thermostat
                     iconColor: Colors.redAccent,
-                    onTap: () {
-                      if (_isPremium) {
-                         _startQuizByCategory(context, 'part3');
-                      } else {
-                        _showPremiumLock(context);
-                      }
-                    },
-                    isLocked: !_isPremium,
+                    onTap: () => _startQuizByCategory(context, 'part3'),
                   ),
                   const SizedBox(height: 16),
                   
@@ -466,14 +437,7 @@ class _HomePageState extends State<HomePage> {
                     title: AppLocalizations.of(context)!.part4Title,
                     icon: Icons.gavel,
                     iconColor: Colors.purple,
-                    onTap: () {
-                      if (_isPremium) {
-                         _startQuizByCategory(context, 'part4');
-                      } else {
-                        _showPremiumLock(context);
-                      }
-                    },
-                    isLocked: !_isPremium,
+                    onTap: () => _startQuizByCategory(context, 'part4'),
                   ),
                   const SizedBox(height: 16),
 
@@ -482,14 +446,7 @@ class _HomePageState extends State<HomePage> {
                     title: AppLocalizations.of(context)!.part5Title,
                     icon: Icons.science, 
                     iconColor: Colors.teal,
-                    onTap: () {
-                      if (_isPremium) {
-                         _startQuizByCategory(context, 'part5');
-                      } else {
-                        _showPremiumLock(context);
-                      }
-                    },
-                    isLocked: !_isPremium,
+                    onTap: () => _startQuizByCategory(context, 'part5'),
                   ),
 
                   const SizedBox(height: 40),
@@ -511,17 +468,12 @@ class _HomePageState extends State<HomePage> {
                     ),
                   ),
                   const SizedBox(height: 40),
+
+                  // Sister App Promo
+                  _buildSisterAppPromo(),
+                  const SizedBox(height: 40),
                 ],
               ),
-            ),
-          ),
-          
-          // Ad Banner
-          const SafeArea(
-            top: false,
-            child: SizedBox(
-              height: 60,
-              child: AdBanner(adKey: 'home', keepAlive: true),
             ),
           ),
         ],
@@ -529,29 +481,115 @@ class _HomePageState extends State<HomePage> {
     );
   }
 
-  void _showPremiumLock(BuildContext context) {
-      showDialog(
-        context: context,
-        builder: (ctx) => AlertDialog(
-          title: Text(AppLocalizations.of(context)!.locked),
-          content: Text(AppLocalizations.of(context)!.premiumDesc),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(ctx),
-              child: const Text("OK"),
+  Widget _buildSisterAppPromo() {
+    return Container(
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(16),
+        boxShadow: [
+          BoxShadow(
+            color: Colors.black.withValues(alpha: 0.05),
+            blurRadius: 10,
+            offset: const Offset(0, 4),
+          ),
+        ],
+      ),
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          onTap: () => _showSisterAppDialog(),
+          borderRadius: BorderRadius.circular(16),
+          child: Padding(
+            padding: const EdgeInsets.all(16.0),
+            child: Row(
+              children: [
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(12),
+                  child: Image.asset(
+                    'assets/sister_app_icon.jpg',
+                    width: 60,
+                    height: 60,
+                  ),
+                ),
+                const SizedBox(width: 16),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        AppLocalizations.of(context)!.otherApps,
+                        style: const TextStyle(
+                          fontSize: 14,
+                          color: Colors.orange,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                      const Text(
+                        "Sake Exam L1: Study & Quiz",
+                        style: TextStyle(
+                          fontSize: 18,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.black87,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                const Icon(Icons.open_in_new, color: Colors.grey),
+              ],
             ),
-             TextButton(
-              onPressed: () {
-                Navigator.pop(ctx);
-                Navigator.of(context).push(
-                  MaterialPageRoute(builder: (_) => const SettingsPage()),
-                );
-              },
-              child: Text(AppLocalizations.of(context)!.settingsTitle),
-            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  void _showSisterAppDialog() {
+    showDialog(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
+        title: Row(
+          children: [
+            const Icon(Icons.star, color: Colors.orange),
+            const SizedBox(width: 8),
+            Expanded(child: Text(AppLocalizations.of(context)!.sisterAppPromoTitle)),
           ],
         ),
-      );
+        content: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+             ClipRRect(
+              borderRadius: BorderRadius.circular(16),
+              child: Image.asset('assets/sister_app_icon.jpg', width: 100, height: 100),
+            ),
+            const SizedBox(height: 16),
+            Text(AppLocalizations.of(context)!.sisterAppPromoDesc),
+          ],
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(ctx),
+            child: Text(AppLocalizations.of(context)!.cancel, style: const TextStyle(color: Colors.grey)),
+          ),
+          ElevatedButton(
+            onPressed: () async {
+              Navigator.pop(ctx);
+              final Uri url = Uri.parse('https://apps.apple.com/app/id6757670229');
+              if (!await launchUrl(url)) {
+                debugPrint('Could not launch $url');
+              }
+            },
+            style: ElevatedButton.styleFrom(
+              backgroundColor: Colors.orange,
+              foregroundColor: Colors.white,
+              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+            ),
+            child: Text(AppLocalizations.of(context)!.gotoStore),
+          ),
+        ],
+      ),
+    );
   }
 }
 
@@ -561,14 +599,12 @@ class _MenuButton extends StatelessWidget {
   final IconData icon;
   final Color iconColor;
   final VoidCallback onTap;
-  final bool isLocked;
 
   const _MenuButton({
     required this.title,
     required this.icon,
     required this.iconColor,
     required this.onTap,
-    this.isLocked = false,
   });
 
   @override
@@ -618,9 +654,9 @@ class _MenuButton extends StatelessWidget {
                     ],
                   ),
                 ),
-                Icon(
-                  isLocked ? Icons.lock : Icons.chevron_right, 
-                  color: isLocked ? Colors.grey : Colors.grey[400]
+                const Icon(
+                  Icons.chevron_right, 
+                  color: Colors.grey
                 ),
               ],
             ),
@@ -747,7 +783,8 @@ class _QuizPageState extends State<QuizPage> {
     }
     
     if (mounted) {
-      final shouldShow = await PrefsHelper.shouldShowInterstitial();
+      final bool isPremium = PurchaseManager.instance.isPremiumNotifier.value;
+      final shouldShow = !isPremium && await PrefsHelper.shouldShowInterstitial();
       
       if (shouldShow) {
         AdManager.instance.showInterstitial(
@@ -848,45 +885,18 @@ class _QuizPageState extends State<QuizPage> {
                   },
                 ),
               ),
-              Container(
-                padding: const EdgeInsets.only(bottom: 40, top: 20),
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    ElevatedButton.icon(
-                      onPressed: () {
-                        controller.unswipe();
-                        setState(() {
-                          if (_currentIndex > 1) {
-                            _currentIndex--;
-                          }
-                          if (_answerHistory.isNotEmpty) {
-                            final last = _answerHistory.removeLast();
-                            final bool wasCorrect = last['result'];
-                            final Quiz quiz = last['quiz'];
-                            
-                            if (wasCorrect) {
-                              _score--;
-                              if (widget.isWeaknessReview) {
-                                _correctQuizzesInReview.remove(quiz);
-                              }
-                            } else {
-                              _incorrectQuizzes.remove(quiz);
-                            }
-                          }
-                        });
-                      },
-                      icon: const Icon(Icons.undo),
-                      label:  Text(AppLocalizations.of(context)!.retry),
-                      style: ElevatedButton.styleFrom(
-                        padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
-                        backgroundColor: Colors.white,
-                        foregroundColor: Colors.black87,
-                        elevation: 2,
-                      ),
+              ValueListenableBuilder<bool>(
+                valueListenable: PurchaseManager.instance.isPremiumNotifier,
+                builder: (context, isPremium, child) {
+                  if (isPremium) return const SizedBox.shrink();
+                  return const SafeArea(
+                    top: false,
+                    child: SizedBox(
+                      height: 60,
+                      child: AdBanner(adKey: 'quiz', keepAlive: true),
                     ),
-                  ],
-                ),
+                  );
+                },
               ),
             ],
           ),
@@ -912,14 +922,14 @@ class _QuizPageState extends State<QuizPage> {
           ),
         ],
       ),
-      alignment: Alignment.center,
       child: Column(
+        mainAxisAlignment: MainAxisAlignment.start,
         children: [
           if (hasImage) 
-            Expanded(
-              flex: 4,
+            SizedBox(
+              height: 200, // Fixed height for image to keep question top-ish
+              width: double.infinity,
               child: Container(
-                width: double.infinity,
                 color: Colors.grey[200],
                 child: Image.asset(
                   quiz.imagePath!,
@@ -936,50 +946,42 @@ class _QuizPageState extends State<QuizPage> {
                   },
                 ),
               ),
-            )
-          else 
-            const Spacer(flex: 2),
+            ),
 
           Expanded(
-            flex: 5,
             child: Padding(
               padding: const EdgeInsets.all(24.0),
-              child: LayoutBuilder(
-                builder: (context, constraints) {
-                  return FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: SizedBox(
-                      width: constraints.maxWidth,
-                      child: Column(
-                        mainAxisAlignment: MainAxisAlignment.center,
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                           if (!hasImage)
-                            const Text(
-                              "Q.",
-                              style: TextStyle(
-                                fontSize: 40,
-                                fontWeight: FontWeight.bold,
-                                color: Colors.blueGrey,
-                              ),
-                            ),
-                          if (!hasImage) const SizedBox(height: 20),
-
-                          Text(
-                            quiz.question,
-                            style: TextStyle(
-                              fontSize: hasImage ? 20 : 24,
-                              fontWeight: FontWeight.bold,
-                              height: 1.3,
-                              color: Colors.black87,
-                            ),
-                            textAlign: TextAlign.center,
-                          ),
-                        ],
-                      ),
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.start,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  const Text(
+                    "Q.",
+                    style: TextStyle(
+                      fontSize: 40,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.blueGrey,
                     ),
-                  );
-                },
+                    textAlign: TextAlign.center,
+                  ),
+                  const SizedBox(height: 20),
+                  Expanded(
+                    child: AutoSizeText(
+                      quiz.question,
+                      style: TextStyle(
+                        fontSize: hasImage ? 24 : 32,
+                        fontWeight: FontWeight.bold,
+                        height: 1.3,
+                        color: Colors.black87,
+                      ),
+                      textAlign: TextAlign.left,
+                      minFontSize: 12,
+                      stepGranularity: 1,
+                      overflow: TextOverflow.ellipsis,
+                      maxLines: 20,
+                    ),
+                  ),
+                ],
               ),
             ),
           ),
@@ -1035,7 +1037,13 @@ class ResultPage extends StatelessWidget {
             // -----------------------------------------------------------------
             // 1. 上部エリア
             // -----------------------------------------------------------------
-            const AdBanner(adKey: 'result'), // 一番上に広告バナー
+            ValueListenableBuilder<bool>(
+              valueListenable: PurchaseManager.instance.isPremiumNotifier,
+              builder: (context, isPremium, child) {
+                if (isPremium) return const SizedBox.shrink();
+                return const AdBanner(adKey: 'result'); // 一番上に広告バナー
+              },
+            ),
 
             Container(
               width: double.infinity,
