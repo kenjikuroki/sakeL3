@@ -7,6 +7,7 @@ import 'package:intl/intl.dart' as intl;
 
 import 'app_localizations_en.dart';
 import 'app_localizations_es.dart';
+import 'app_localizations_ja.dart';
 
 // ignore_for_file: type=lint
 
@@ -96,6 +97,7 @@ abstract class AppLocalizations {
   static const List<Locale> supportedLocales = <Locale>[
     Locale('en'),
     Locale('es'),
+    Locale('ja'),
   ];
 
   /// The title of the application
@@ -337,6 +339,84 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Cancel'**
   String get cancel;
+
+  /// No description provided for @shuffle.
+  ///
+  /// In en, this message translates to:
+  /// **'Shuffle'**
+  String get shuffle;
+
+  /// No description provided for @sequential.
+  ///
+  /// In en, this message translates to:
+  /// **'Sequential'**
+  String get sequential;
+
+  /// No description provided for @premiumUpgrade.
+  ///
+  /// In en, this message translates to:
+  /// **'Premium Upgrade'**
+  String get premiumUpgrade;
+
+  /// No description provided for @benefit1Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Unlock \'Sequential\' Mode'**
+  String get benefit1Title;
+
+  /// No description provided for @benefit1Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Solve all questions in order from the first one.'**
+  String get benefit1Desc;
+
+  /// No description provided for @benefit2Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove All Ads'**
+  String get benefit2Title;
+
+  /// No description provided for @benefit2Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Completely hide all banners and video ads.'**
+  String get benefit2Desc;
+
+  /// No description provided for @benefit3Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Category Review'**
+  String get benefit3Title;
+
+  /// No description provided for @benefit3Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Efficiently review by narrowing down by part.'**
+  String get benefit3Desc;
+
+  /// No description provided for @upgradeNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Upgrade Now'**
+  String get upgradeNow;
+
+  /// No description provided for @selectCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Select Category'**
+  String get selectCategory;
+
+  /// No description provided for @questionsLabelPlural.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} questions'**
+  String questionsLabelPlural(int count);
+
+  /// No description provided for @allCategories.
+  ///
+  /// In en, this message translates to:
+  /// **'All Categories'**
+  String get allCategories;
 }
 
 class _AppLocalizationsDelegate
@@ -350,7 +430,7 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) =>
-      <String>['en', 'es'].contains(locale.languageCode);
+      <String>['en', 'es', 'ja'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -363,6 +443,8 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
       return AppLocalizationsEn();
     case 'es':
       return AppLocalizationsEs();
+    case 'ja':
+      return AppLocalizationsJa();
   }
 
   throw FlutterError(

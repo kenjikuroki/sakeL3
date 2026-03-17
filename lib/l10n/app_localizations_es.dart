@@ -129,4 +129,47 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get cancel => 'Cancelar';
+
+  @override
+  String get shuffle => 'Aleatorio';
+
+  @override
+  String get sequential => 'Secuencial';
+
+  @override
+  String get premiumUpgrade => 'Mejora Premium';
+
+  @override
+  String get benefit1Title => 'Desbloquear modo \'Secuencial\'';
+
+  @override
+  String get benefit1Desc =>
+      'Resuelve todas las preguntas en orden desde la primera.';
+
+  @override
+  String get benefit2Title => 'Eliminar todos los anuncios';
+
+  @override
+  String get benefit2Desc =>
+      'Oculta completamente todos los banners y anuncios de video.';
+
+  @override
+  String get benefit3Title => 'Revisión por categoría';
+
+  @override
+  String get benefit3Desc => 'Revisa eficientemente filtrando por parte.';
+
+  @override
+  String get upgradeNow => 'Actualizar ahora';
+
+  @override
+  String get selectCategory => 'Seleccionar categoría';
+
+  @override
+  String questionsLabelPlural(int count) {
+    return '$count preguntas';
+  }
+
+  @override
+  String get allCategories => 'Todas las categorías';
 }

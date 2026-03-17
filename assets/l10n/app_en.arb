@@ -138,5 +138,25 @@
   "sisterAppPromoTitle": "Recommended",
   "sisterAppPromoDesc": "Master Sake Level 1 with our dedicated study and quiz app!",
   "gotoStore": "Go to Store",
-  "cancel": "Cancel"
+  "cancel": "Cancel",
+  "shuffle": "Shuffle",
+  "sequential": "Sequential",
+  "premiumUpgrade": "Premium Upgrade",
+  "benefit1Title": "Unlock 'Sequential' Mode",
+  "benefit1Desc": "Solve all questions in order from the first one.",
+  "benefit2Title": "Remove All Ads",
+  "benefit2Desc": "Completely hide all banners and video ads.",
+  "benefit3Title": "Category Review",
+  "benefit3Desc": "Efficiently review by narrowing down by part.",
+  "upgradeNow": "Upgrade Now",
+  "selectCategory": "Select Category",
+  "questionsLabelPlural": "{count} questions",
+  "@questionsLabelPlural": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "allCategories": "All Categories"
 }

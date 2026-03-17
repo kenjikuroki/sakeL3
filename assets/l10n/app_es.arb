@@ -39,5 +39,25 @@
   "sisterAppPromoTitle": "Recomendado",
   "sisterAppPromoDesc": "¡Domina el nivel 1 de Sake con nuestra aplicación dedicada de estudio y cuestionarios!",
   "gotoStore": "Ir a la tienda",
-  "cancel": "Cancelar"
+  "cancel": "Cancelar",
+  "shuffle": "Aleatorio",
+  "sequential": "Secuencial",
+  "premiumUpgrade": "Mejora Premium",
+  "benefit1Title": "Desbloquear modo 'Secuencial'",
+  "benefit1Desc": "Resuelve todas las preguntas en orden desde la primera.",
+  "benefit2Title": "Eliminar todos los anuncios",
+  "benefit2Desc": "Oculta completamente todos los banners y anuncios de video.",
+  "benefit3Title": "Revisión por categoría",
+  "benefit3Desc": "Revisa eficientemente filtrando por parte.",
+  "upgradeNow": "Actualizar ahora",
+  "selectCategory": "Seleccionar categoría",
+  "questionsLabelPlural": "{count} preguntas",
+  "@questionsLabelPlural": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "allCategories": "Todas las categorías"
 }
